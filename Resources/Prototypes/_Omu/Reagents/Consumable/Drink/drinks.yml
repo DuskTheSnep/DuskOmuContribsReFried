@@ -1,0 +1,20 @@
+- type: reagent
+  id: SteamedMilk
+  name: reagent-name-steamed-milk
+  group: Drinks
+  desc: reagent-desc-steamed-milk
+  physicalDesc: reagent-physical-desc-opaque
+  flavor: steamed-milk
+  color: "#BEBEBB"
+  recognizable: true
+  plantMetabolism:
+  - !type:PlantAdjustNutrition
+    amount: 0.1
+  - !type:PlantAdjustWater
+    amount: 0.9
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 4

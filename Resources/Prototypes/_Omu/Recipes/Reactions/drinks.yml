@@ -1,0 +1,8 @@
+- type: reaction
+  id: SteamedMilk
+  minTemp: 340
+  reactants:
+    Milk:
+      amount: 1
+  products:
+    SteamedMilk: 1

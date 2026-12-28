@@ -1,0 +1,4 @@
+- type: flavor
+  id: steamed-milk
+  flavorType: Complex
+  description: flavor-complex-steamed-milk

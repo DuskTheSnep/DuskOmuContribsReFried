@@ -1,0 +1,16 @@
+# File for Omu pre-filled drinks
+# When adding new drinks also add to random spawner located in Resources\Prototypes\Entities\Markers\Spawners\Random\Food_Drinks\drinks_glass.yml
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkGlassWhiteSteamed
+  suffix: steamed milk
+  components:
+  - type: Solution
+    solution:
+        reagents:
+        - ReagentId: SteamedMilk
+          Quantity: 30
+  - type: Icon
+    sprite: Objects/Consumable/Drinks/glass_white.rsi
+    state: icon
