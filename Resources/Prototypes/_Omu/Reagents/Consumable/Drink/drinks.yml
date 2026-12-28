@@ -9,9 +9,9 @@
   recognizable: true
   plantMetabolism:
   - !type:PlantAdjustNutrition
-    amount: 0.1
+    amount: 0.05
   - !type:PlantAdjustWater
-    amount: 0.9
+    amount: 0.85
   metabolisms:
     Digestion:
       effects:
