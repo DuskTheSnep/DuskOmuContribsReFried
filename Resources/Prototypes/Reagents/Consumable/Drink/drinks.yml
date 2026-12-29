@@ -422,7 +422,7 @@
   id: Tea
   name: reagent-name-tea
   parent: BaseDrink
-  desc: reagent-desc-tea # Omustation
+  desc: reagent-desc-tea-omu # Omustation
   physicalDesc: reagent-physical-desc-aromatic
   flavor: tea-omu # Omustation
   color: "#101000" # Omustation
