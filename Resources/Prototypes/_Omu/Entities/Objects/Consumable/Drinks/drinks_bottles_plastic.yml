@@ -25,6 +25,34 @@
 
 - type: entity
   parent: CustomDrinkJugFilled
+  id: DrinkWaterJug
+  name: water jug
+  description: Extra refreshing!
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Water
+        Quantity: 240
+  - type: Label
+    localizedLabel: reagent-name-water
+
+- type: entity
+  parent: CustomDrinkJugFilled
+  id: DrinkHotCocoJug
+  name: hot chocolate jug
+  description: Enough chocolate to fill a small factory.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: HotCocoa
+        Quantity: 240
+  - type: Label
+    localizedLabel: reagent-name-hot-cocoa
+
+- type: entity
+  parent: CustomDrinkJugFilled
   id: DrinkSoyMilkJug
   name: soy milk jug
   suffix: For Drinks, Full
@@ -51,3 +79,77 @@
         Quantity: 240
   - type: Label
     localizedLabel: reagent-name-espresso
+
+# Jugs, Heated
+
+- type: entity
+  parent: DrinkWaterJug
+  id: DrinkWaterJugHot
+  suffix: Full, Heated
+  components:
+  - type: Solution
+    solution:
+      temperature: 373
+
+- type: entity
+  parent: DrinkHotCocoJug
+  id: DrinkHotCocoJugHot
+  suffix: Full, Heated
+  components:
+  - type: Solution
+    solution:
+      temperature: 349
+
+#- type: entity # TODO uncomment this when cider added
+#  parent: DrinkCiderJug
+#  id: DrinkCiderJugHot
+#  suffix: Full, Heated
+#  components:
+#  - type: Solution
+#    solution:
+#      temperature: 349
+
+#- type: entity # TODO uncomment this when chai tea added
+#  parent: DrinkChaiTeaJug
+#  id: DrinkChaiTeaJugHot
+#  suffix: Full, Heated
+#  components:
+#  - type: Solution
+#    solution:
+#      temperature: 349
+
+- type: entity
+  parent: DrinkGreenTeaJug
+  id: DrinkGreenTeaJugHot
+  suffix: Full, Heated
+  components:
+  - type: Solution
+    solution:
+      temperature: 349
+
+- type: entity
+  parent: DrinkTeaJug
+  id: DrinkTeaJugHot
+  suffix: Full, Heated
+  components:
+  - type: Solution
+    solution:
+      temperature: 349
+
+- type: entity
+  parent: DrinkEspressoJug
+  id: DrinkEspressoJugHot
+  suffix: Full, Heated
+  components:
+  - type: Solution
+    solution:
+      temperature: 369
+
+- type: entity
+  parent: DrinkCoffeeJug
+  id: DrinkCoffeeJugHot
+  suffix: Full, Heated
+  components:
+  - type: Solution
+    solution:
+      temperature: 369

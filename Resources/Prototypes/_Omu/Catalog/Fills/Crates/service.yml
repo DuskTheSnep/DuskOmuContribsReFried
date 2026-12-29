@@ -8,9 +8,15 @@
     containers:
       entity_storage: !type:AllSelector
         children:
-        - id: DrinkCoffeeJug
-        - id: DrinkEspressoJug
+        - id: DrinkCoffeeJugHot
+        - id: DrinkEspressoJugHot
+        - id: DrinkTeaJugHot
+        - id: DrinkGreenTeaJugHot
+        #- id: DrinkChaiTeaJug # TODO add chai tea
+        #- id: DrinkCiderJug # TODO add cider
         - id: DrinkCreamCartonXL
         - id: DrinkSugarJug
         - id: DrinkMilkJug
         - id: DrinkSoyMilkJug
+        - id: DrinkHotCocoJugHot
+        - id: DrinkWaterJugHot

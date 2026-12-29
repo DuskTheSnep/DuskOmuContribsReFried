@@ -306,7 +306,7 @@
         #- id: DrinkCreamCartonXL # Omustation
         - id: DrinkDrGibbJug
         - id: DrinkEnergyDrinkJug
-        - id: DrinkGreenTeaJug
+        #- id: DrinkGreenTeaJug # Omustation
         - id: DrinkIceJug
         - id: DrinkJuiceLimeCartonXL
         - id: DrinkJuiceOrangeCartonXL
@@ -316,7 +316,7 @@
         - id: DrinkSpaceMountainWindBottleFull
         - id: DrinkSpaceUpBottleFull
         #- id: DrinkSugarJug # Omustation
-        - id: DrinkTeaJug
+        #- id: DrinkTeaJug # Omustation
         - id: DrinkTonicWaterBottleFull
         - id: DrinkWaterMelonJuiceJug
 
