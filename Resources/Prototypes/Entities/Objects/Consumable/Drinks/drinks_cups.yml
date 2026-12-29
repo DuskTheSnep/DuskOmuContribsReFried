@@ -209,7 +209,7 @@
 ## Filled
 
 - type: entity
-  parent: DrinkBaseMug
+  parent: DrinkBaseCupVending # Omustation
   id: DrinkHotCoco
   name: hot chocolate
   suffix: Full
@@ -220,19 +220,21 @@
       reagents:
       - ReagentId: HotCocoa
         Quantity: 30
-  - type: Icon
-    sprite: Objects/Consumable/Drinks/mug.rsi
-    state: icon-vend-brown
+  # Omustation start
+  #- type: Icon
+  #  sprite: Objects/Consumable/Drinks/mug.rsi
+  #  state: icon-vend-brown
   - type: Sprite
     layers:
-    - state: icon
-    - state: fill-3
+  #  - state: icon
+    - state: icon-mocha-cream
       map: ["enum.SolutionContainerLayers.Fill"]
-  - type: TrashOnSolutionEmpty
-    solution: drink
+  #- type: TrashOnSolutionEmpty
+  #  solution: drink
+  # Omustation end
 
 - type: entity
-  parent: DrinkBaseMug
+  parent: DrinkBaseCupVending # Omustation
   id: DrinkHotCoffee
   name: coffee
   suffix: Full
@@ -243,16 +245,18 @@
       reagents:
       - ReagentId: Coffee
         Quantity: 30
-  - type: Icon
-    sprite: Objects/Consumable/Drinks/mug.rsi
-    state: icon-vend-brown
+  # Omustation start
+  #- type: Icon
+  #  sprite: Objects/Consumable/Drinks/mug.rsi
+  #  state: icon-vend-brown
   - type: Sprite
     layers:
-    - state: icon
-    - state: fill-3
+  #  - state: icon
+    - state: icon-coffee
       map: ["enum.SolutionContainerLayers.Fill"]
-  - type: TrashOnSolutionEmpty
-    solution: drink
+  #- type: TrashOnSolutionEmpty
+  #  solution: drink
+  # Omustation End
 
 - type: entity
   parent: DrinkBaseCupVending # Omustation
@@ -284,7 +288,7 @@
   # Omustation End
 
 - type: entity
-  parent: DrinkTeacupEmpty
+  parent: DrinkBaseCupVending # Omustation
   id: DrinkTeacup
   name: tea
   components:
@@ -292,15 +296,21 @@
     solution:
       reagents:
       - ReagentId: Tea
-        Quantity: 17
-  - type: Icon
-    sprite: Objects/Consumable/Drinks/teacup.rsi
-    state: icon-vend-tea
-  - type: TrashOnSolutionEmpty
-    solution: drink
+  # Omustation start
+        Quantity: 30
+  - type: Sprite
+    layers:
+    - state: icon-tea
+      map: ["enum.SolutionContainerLayers.Fill"]
+  #- type: Icon
+  #  sprite: Objects/Consumable/Drinks/teacup.rsi
+  #  state: icon-vend-tea
+  #- type: TrashOnSolutionEmpty
+  #  solution: drink
+  # Omustation end
 
 - type: entity
-  parent: DrinkTeacupEmpty
+  parent: DrinkBaseCupVending # Omustation
   id: DrinkGreenTea
   name: green tea
   components:
@@ -308,12 +318,18 @@
     solution:
       reagents:
       - ReagentId: GreenTea
-        Quantity: 17
-  - type: Icon
-    sprite: Objects/Consumable/Drinks/teacup.rsi
-    state: icon-vend-green-tea
-  - type: TrashOnSolutionEmpty
-    solution: drink
+  # Omustation start
+        Quantity: 30
+  - type: Sprite
+    layers:
+    - state: icon-greentea
+      map: ["enum.SolutionContainerLayers.Fill"]
+  #- type: Icon
+  #  sprite: Objects/Consumable/Drinks/teacup.rsi
+  #  state: icon-vend-green-tea
+  #- type: TrashOnSolutionEmpty
+  #  solution: drink
+  # Omustation end
 
 # TODO this needs fill levels
 - type: entity

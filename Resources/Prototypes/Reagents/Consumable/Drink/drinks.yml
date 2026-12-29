@@ -122,6 +122,12 @@
   physicalDesc: reagent-physical-desc-aromatic
   flavor: tea
   color: "#7EB626"
+  # Omustation start - it's still tea
+  metabolisms:
+    Digestion:
+      metabolites:
+        Theobromine: 0.1
+  # Omustation end
   metamorphicSprite:
     sprite: Objects/Consumable/Drinks/greenteaglass.rsi
     state: icon_empty
