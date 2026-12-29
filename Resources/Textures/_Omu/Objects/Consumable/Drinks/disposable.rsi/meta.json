@@ -1,0 +1,55 @@
+{
+    "version": 1,
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Taken from Aurorastation at commit https://github.com/Aurorastation/Aurora.3/commit/4815bba8fb9d49a8a8f63ff4950fcb50799534c2. Fill levels by DuskTheSnep",
+    "states": [
+        {
+            "name": "icon"
+        },
+		{
+            "name": "icon-trash"
+        },
+        {
+            "name": "icon-coffee"
+        },
+        {
+            "name": "icon-greentea"
+        },
+        {
+            "name": "icon-chai"
+        },
+        {
+            "name": "icon-latte"
+        },
+        {
+            "name": "icon-latte-cream"
+        },
+        {
+            "name": "icon-latte-pumpkin"
+        },
+        {
+            "name": "icon-latte-soy"
+        },
+        {
+            "name": "icon-mocha"
+        },
+        {
+            "name": "icon-mocha-cream"
+        },
+        {
+            "name": "icon-sromshine"
+        },
+        {
+            "name": "inhand-left",
+            "directions": 4
+        },
+        {
+            "name": "inhand-right",
+            "directions": 4
+        }
+    ]
+}

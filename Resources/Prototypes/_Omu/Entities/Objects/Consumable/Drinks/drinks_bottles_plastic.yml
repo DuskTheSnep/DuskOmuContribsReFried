@@ -1,3 +1,28 @@
+# Plastic Cups
+
+- type: entity
+  abstract: false
+  parent: [ DrinkBaseMaterialPlastic, DrinkBaseCup ]
+  id: DrinkBaseCupVending
+  name: cup
+  description: A plastic cup.
+  components:
+  - type: Sprite
+    sprite: _Omu/Objects/Consumable/Drinks/disposable.rsi
+    layers:
+    - state: icon
+      map: [ "enum.SolutionContainerLayers.Fill" ]
+  - type: SolutionContainerVisuals
+    maxFillLevels: 2
+    changeColor: false
+    emptySpriteName: icon-trash
+    solutionName: drink
+  - type: TrashOnSolutionEmpty
+    solution: drink
+  - type: Appearance
+
+# Jugs
+
 - type: entity
   parent: CustomDrinkJugFilled
   id: DrinkSoyMilkJug

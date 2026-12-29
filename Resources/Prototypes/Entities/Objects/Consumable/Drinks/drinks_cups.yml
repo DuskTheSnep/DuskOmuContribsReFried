@@ -255,7 +255,7 @@
     solution: drink
 
 - type: entity
-  parent: DrinkBaseMug
+  parent: DrinkBaseCupVending # Omustation
   id: DrinkCafeLatte
   name: cafe latte
   suffix: Full
@@ -266,20 +266,22 @@
       reagents:
       - ReagentId: CafeLatte
         Quantity: 30
-  - type: Icon
-    sprite: Objects/Consumable/Drinks/cafe_latte.rsi
-    state: icon-vend
+  # Omustation Start
+  #- type: Icon
+  #  sprite: Objects/Consumable/Drinks/cafe_latte.rsi
+  #  state: icon-vend
   - type: Sprite
-    sprite: Objects/Consumable/Drinks/cafe_latte.rsi
+  #  sprite: Objects/Consumable/Drinks/cafe_latte.rsi
     layers:
     - state: icon
-    - state: fill-1
+    - state: icon-latte
       map: ["enum.SolutionContainerLayers.Fill"]
-  - type: SolutionContainerVisuals
-    maxFillLevels: 1
-    changeColor: false
-  - type: TrashOnSolutionEmpty
-    solution: drink
+  #- type: SolutionContainerVisuals
+  #  maxFillLevels: 1
+  #  changeColor: false
+  #- type: TrashOnSolutionEmpty
+  #  solution: drink
+  # Omustation End
 
 - type: entity
   parent: DrinkTeacupEmpty
