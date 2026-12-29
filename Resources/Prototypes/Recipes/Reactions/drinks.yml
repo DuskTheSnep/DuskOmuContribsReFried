@@ -269,7 +269,7 @@
 - type: reaction
   id: CafeLatte
   reactants:
-    Coffee: # Omustation # TODO replace this with flat white when added
+    FlatWhite: # Omustation
       amount: 1
     SteamedMilk: # Omustation
       amount: 1

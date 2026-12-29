@@ -123,6 +123,10 @@
         - id: DrinkShakeWhite
         - id: DrinkTheMartinez
         - id: DrinkMoonshineGlass
+        ## Omustation start
+        - id: DrinkFlatWhite
+        - id: DrinkCafeLatte
+        ## Omustation end
       - !type:GroupSelector #rare
         weight: 0.05
         children:
@@ -139,4 +143,6 @@
         - id: DrinkHoochGlass
         - id: DrinkBeepskySmashGlass
         - id: DrinkBacchusBlessing
+        ## Omustation start
+        ## Omustation end
     offset: 0.0

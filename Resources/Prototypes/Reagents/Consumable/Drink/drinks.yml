@@ -12,6 +12,13 @@
       metabolites:
         Theobromine: 0.1
       effects:
+      # Omustation start
+      - !type:Jitter
+        conditions:
+        - !type:ReagentCondition
+          reagent: Coffee
+          min: 30
+      # Omustation end
       - !type:Satiate
         satiationType: Thirst
         factor: 2
@@ -103,9 +110,16 @@
   metamorphicChangeColor: true # Omustation
   metabolisms:
     Digestion:
-      metabolites: # Omustation - sorry guys its still coffee
+      # Omustation start
+      metabolites:
         Theobromine: 0.1
       effects:
+      - !type:Jitter
+        conditions:
+        - !type:ReagentCondition
+          reagent: CafeLatte
+          min: 30
+      # Omustation end
       - !type:Satiate
         satiationType: Thirst
         factor: 2
@@ -171,6 +185,13 @@
       metabolites:
         Theobromine: 0.1
       effects:
+      # Omustation start
+      - !type:Jitter
+        conditions:
+        - !type:ReagentCondition
+          reagent: IcedCoffee
+          min: 30
+      # Omustation end
       - !type:Satiate
         satiationType: Thirst
         factor: 2
@@ -407,9 +428,16 @@
   metamorphicChangeColor: true # Omustation
   metabolisms:
     Digestion:
-      metabolites: # Omustation - sorry guys its still coffee
+      # Omustation start
+      metabolites:
         Theobromine: 0.1
       effects:
+      - !type:Jitter
+        conditions:
+        - !type:ReagentCondition
+          reagent: SoyLatte
+          min: 30
+      # Omustation end
       - !type:Satiate
         satiationType: Thirst
         factor: 2

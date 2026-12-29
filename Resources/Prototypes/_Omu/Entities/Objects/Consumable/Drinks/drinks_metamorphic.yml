@@ -35,3 +35,87 @@
   - type: Icon
     sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
     state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkMacchiato
+  suffix: macchiato
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Macchiato
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkCappuccino
+  suffix: cappuccino
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Cappuccino
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkAmericano
+  suffix: americano
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Americano
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkFlatWhite
+  suffix: flat white
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: FlatWhite
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon

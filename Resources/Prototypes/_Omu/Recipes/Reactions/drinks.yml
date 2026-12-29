@@ -6,3 +6,43 @@
       amount: 1
   products:
     SteamedMilk: 1
+
+- type: reaction
+  id: Macchiato
+  reactants:
+    Espresso:
+      amount: 1
+    SteamedMilk:
+      amount: 1
+  products:
+    Macchiato: 2
+
+- type: reaction
+  id: Cappuccino
+  reactants:
+    Macchiato:
+      amount: 1
+    SteamedMilk:
+      amount: 1
+  products:
+    Cappuccino: 2
+
+- type: reaction
+  id: Americano
+  reactants:
+    Espresso:
+      amount: 1
+    Water:
+      amount: 1
+  products:
+    Americano: 2
+
+- type: reaction
+  id: FlatWhite
+  reactants:
+    Espresso:
+      amount: 1
+    Milk:
+      amount: 1
+  products:
+    FlatWhite: 2

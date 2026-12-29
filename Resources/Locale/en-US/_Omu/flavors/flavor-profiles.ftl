@@ -8,4 +8,7 @@ flavor-complex-soy-latte = like creamy coffee
 flavor-complex-steamed-milk = like hot creamy milk
 
 flavor-complex-espresso = like bitter coffee
-
+flavor-complex-macchiato = like very bitter milk foam
+flavor-complex-cappuccino = like bitter milk foam
+flavor-complex-americano = like delicious coffee
+flavor-complex-flat-white = like slightly bitter cream

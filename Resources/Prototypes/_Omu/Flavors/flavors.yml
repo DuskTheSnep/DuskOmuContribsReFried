@@ -32,3 +32,22 @@
   flavorType: Complex
   description: flavor-complex-espresso
 
+- type: flavor
+  id: macchiato
+  flavorType: Complex
+  description: flavor-complex-macchiato
+
+- type: flavor
+  id: cappuccino
+  flavorType: Complex
+  description: flavor-complex-cappuccino
+
+- type: flavor
+  id: americano
+  flavorType: Complex
+  description: flavor-complex-americano
+
+- type: flavor
+  id: flat-white
+  flavorType: Complex
+  description: flavor-complex-flat-white

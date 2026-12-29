@@ -29,24 +29,23 @@
   physicalDesc: reagent-physical-desc-aromatic
   flavor: espresso
   color: "#462E00"
-  recognizable: true
   metabolisms:
     Digestion:
       metabolites:
         Theobromine: 0.5
       effects:
+      - !type:Jitter # You just drank an entire glass of espresso, that's gonna mess you up.
+        conditions:
+        - !type:ReagentCondition
+          reagent: Espresso
+          min: 25
       - !type:Satiate
         satiationType: Thirst
         factor: 2
       - !type:ModifyStatusEffect
         effectProto: StatusEffectDrowsiness
-        time: 8
+        time: 5
         type: Remove
-      - !type:Jitter
-        conditions:
-        - !type:ReagentCondition
-          reagent: Espresso
-          min: 20
       - !type:PopupMessage
         conditions:
         - !type:ReagentCondition
@@ -64,6 +63,130 @@
         damage:
           types:
             Poison: 2
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+
+- type: reagent
+  id: Macchiato
+  name: reagent-name-macchiato
+  parent: BaseDrink
+  desc: reagent-desc-macchiato
+  physicalDesc: reagent-physical-desc-aromatic
+  flavor: macchiato
+  color: "#4A2F24"
+  metabolisms:
+    Digestion:
+      metabolites:
+        Theobromine: 0.1
+      effects:
+      - !type:Jitter
+        conditions:
+        - !type:ReagentCondition
+          reagent: Macchiato
+          min: 30
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectDrowsiness
+        time: 2
+        type: Remove
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+
+- type: reagent
+  id: Cappuccino
+  name: reagent-name-cappuccino
+  parent: BaseDrink
+  desc: reagent-desc-cappuccino
+  physicalDesc: reagent-physical-desc-milky
+  flavor: cappuccino
+  color: "#BA8C62"
+  metabolisms:
+    Digestion:
+      metabolites:
+        Theobromine: 0.1
+      effects:
+      - !type:Jitter
+        conditions:
+        - !type:ReagentCondition
+          reagent: Cappuccino
+          min: 30
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectDrowsiness
+        time: 2
+        type: Remove
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+
+- type: reagent
+  id: Americano
+  name: reagent-name-americano
+  parent: BaseDrink
+  desc: reagent-desc-americano
+  physicalDesc: reagent-physical-desc-aromatic
+  flavor: americano
+  color: "#1F120B"
+  metabolisms:
+    Digestion:
+      metabolites:
+        Theobromine: 0.1
+      effects:
+      - !type:Jitter
+        conditions:
+        - !type:ReagentCondition
+          reagent: Americano
+          min: 30
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectDrowsiness
+        time: 2
+        type: Remove
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+
+- type: reagent
+  id: FlatWhite
+  name: reagent-name-flat-white
+  parent: BaseDrink
+  desc: reagent-desc-flat-white
+  physicalDesc: reagent-physical-desc-milky
+  flavor: flat-white
+  color: "#D8AC63"
+  metabolisms:
+    Digestion:
+      metabolites:
+        Theobromine: 0.1
+      effects:
+      - !type:Jitter
+        conditions:
+        - !type:ReagentCondition
+          reagent: FlatWhite
+          min: 30
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectDrowsiness
+        time: 2
+        type: Remove
   metamorphicSprite:
     sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
     state: icon_empty
