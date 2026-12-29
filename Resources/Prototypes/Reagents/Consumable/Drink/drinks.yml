@@ -118,9 +118,9 @@
   id: GreenTea
   name: reagent-name-green-tea
   parent: BaseDrink
-  desc: reagent-desc-green-tea
+  desc: reagent-desc-green-tea-omu # Omustation
   physicalDesc: reagent-physical-desc-aromatic
-  flavor: tea
+  flavor: green-tea # Omustation
   color: "#7EB626"
   # Omustation start - it's still tea
   metabolisms:
@@ -193,6 +193,12 @@
   metamorphicMaxFillLevels: 5
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
+  # Omustation start - it's still tea
+  metabolisms:
+    Digestion:
+      metabolites:
+        Theobromine: 0.1
+  # Omustation end
 
 - type: reagent
   id: IcedTea
@@ -416,10 +422,10 @@
   id: Tea
   name: reagent-name-tea
   parent: BaseDrink
-  desc: reagent-desc-tea
+  desc: reagent-desc-tea # Omustation
   physicalDesc: reagent-physical-desc-aromatic
-  flavor: tea
-  color: "#8a5a3a"
+  flavor: tea-omu # Omustation
+  color: "#101000" # Omustation
   recognizable: true
   metabolisms:
     Digestion:

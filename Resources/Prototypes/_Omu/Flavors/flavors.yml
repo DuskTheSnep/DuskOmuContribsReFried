@@ -1,12 +1,4 @@
-- type: flavor
-  id: steamed-milk
-  flavorType: Complex
-  description: flavor-complex-steamed-milk
-
-- type: flavor
-  id: espresso
-  flavorType: Complex
-  description: flavor-complex-espresso
+# Redone
 
 - type: flavor
   id: caffe-latte
@@ -17,3 +9,26 @@
   id: soy-latte
   flavorType: Complex
   description: flavor-complex-soy-latte
+
+- type: flavor
+  id: tea-omu
+  flavorType: Complex
+  description: flavor-complex-tea-omu
+
+- type: flavor
+  id: green-tea
+  flavorType: Complex
+  description: flavor-complex-green-tea
+
+# New
+
+- type: flavor
+  id: steamed-milk
+  flavorType: Complex
+  description: flavor-complex-steamed-milk
+
+- type: flavor
+  id: espresso
+  flavorType: Complex
+  description: flavor-complex-espresso
+
