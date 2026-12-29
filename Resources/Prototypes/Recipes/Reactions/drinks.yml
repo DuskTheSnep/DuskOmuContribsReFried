@@ -269,9 +269,9 @@
 - type: reaction
   id: CafeLatte
   reactants:
-    Coffee:
+    Coffee: # Omustation # TODO replace this with flat white when added
       amount: 1
-    Milk:
+    SteamedMilk: # Omustation
       amount: 1
   products:
     CafeLatte: 2
@@ -1107,7 +1107,7 @@
 - type: reaction
   id: SoyLatte
   reactants:
-    Coffee:
+    Espresso: # Omustation
       amount: 1
     MilkSoy:
       amount: 1

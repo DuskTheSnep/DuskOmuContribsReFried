@@ -257,7 +257,7 @@
 - type: entity
   parent: DrinkBaseCupVending # Omustation
   id: DrinkCafeLatte
-  name: cafe latte
+  name: caffe latte # Omustation
   suffix: Full
   description: A nice, strong and tasty beverage while you are reading.
   components:
@@ -273,7 +273,7 @@
   - type: Sprite
   #  sprite: Objects/Consumable/Drinks/cafe_latte.rsi
     layers:
-    - state: icon
+  #  - state: icon
     - state: icon-latte
       map: ["enum.SolutionContainerLayers.Fill"]
   #- type: SolutionContainerVisuals

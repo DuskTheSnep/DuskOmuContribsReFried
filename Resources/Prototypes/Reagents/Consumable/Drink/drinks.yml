@@ -87,20 +87,24 @@
 
 - type: reagent
   id: CafeLatte
-  name: reagent-name-cafe-latte
+  name: reagent-name-caffe-latte # Omustation
   parent: BaseDrink
-  desc: reagent-desc-cafe-latte
+  desc: reagent-desc-caffe-latte # Omustation
   physicalDesc: reagent-physical-desc-creamy
-  flavor: creamy
-  color: "#664300"
+  # Omustation start
+  flavor: caffe-latte
+  color: "#9B5E17"
   metamorphicSprite:
-    sprite: Objects/Consumable/Drinks/cafe_latte.rsi
-    state: icon
-  metamorphicMaxFillLevels: 1
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  # Omustation end
   metamorphicFillBaseName: fill-
-  metamorphicChangeColor: false
+  metamorphicChangeColor: true # Omustation
   metabolisms:
     Digestion:
+      metabolites: # Omustation - sorry guys its still coffee
+        Theobromine: 0.1
       effects:
       - !type:Satiate
         satiationType: Thirst
@@ -377,18 +381,22 @@
   id: SoyLatte
   name: reagent-name-soy-latte
   parent: BaseDrink
-  desc: reagent-desc-soy-latte
+  desc: reagent-desc-soy-latte-omu # Omustation
   physicalDesc: reagent-physical-desc-strong-smelling
-  flavor: soy
-  color: "#664300"
+  # Omustation start
+  flavor: soy-latte
+  color: "#A64A1D"
   metamorphicSprite:
-    sprite: Objects/Consumable/Drinks/soy_latte.rsi
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
     state: icon_empty
-  metamorphicMaxFillLevels: 1
+  metamorphicMaxFillLevels: 3
+  # Omustation end
   metamorphicFillBaseName: fill-
-  metamorphicChangeColor: false
+  metamorphicChangeColor: true # Omustation
   metabolisms:
     Digestion:
+      metabolites: # Omustation - sorry guys its still coffee
+        Theobromine: 0.1
       effects:
       - !type:Satiate
         satiationType: Thirst

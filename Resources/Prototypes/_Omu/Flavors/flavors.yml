@@ -7,3 +7,13 @@
   id: espresso
   flavorType: Complex
   description: flavor-complex-espresso
+
+- type: flavor
+  id: caffe-latte
+  flavorType: Complex
+  description: flavor-complex-caffe-latte
+
+- type: flavor
+  id: soy-latte
+  flavorType: Complex
+  description: flavor-complex-soy-latte
