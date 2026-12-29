@@ -45,7 +45,7 @@
         - id: DrinkHotCocoJugHot
         - id: DrinkWaterJugHot
 
-- type: entity # Smaller coffee machine, meant to be put in non-bar places, mainly the bridge.
+- type: entity # Smaller coffee machine, meant to be put in places like departmental breakrooms.
   parent: CoffeeDispenserEmpty
   id: CoffeeDispenserSmall
   name: coffee machine
@@ -61,4 +61,4 @@
       storagebase: !type:AllSelector
         children:
         - id: DrinkCoffeeJug
-        - id: DrinkCreamCartonXL
+        - id: DrinkWaterJugHot
