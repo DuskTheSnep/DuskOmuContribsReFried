@@ -1272,7 +1272,7 @@
 - type: flavor
   id: white-gilgamesh
   flavorType: Complex
-  description: flavor-complex-white-gilgamesh
+  description: flavor-complex-white-gilgamesh-omu # Omustation
 
 - type: flavor
   id: plastic
