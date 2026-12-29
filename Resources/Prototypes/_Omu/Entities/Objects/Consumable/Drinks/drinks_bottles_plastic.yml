@@ -1,0 +1,28 @@
+- type: entity
+  parent: CustomDrinkJugFilled
+  id: DrinkSoyMilkJug
+  name: soy milk jug
+  suffix: For Drinks, Full
+  description: Two cartons in one!
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: MilkSoy
+        Quantity: 240
+  - type: Label
+    localizedLabel: reagent-name-milk-soy
+
+- type: entity
+  parent: CustomDrinkJugFilled
+  id: DrinkEspressoJug
+  name: espresso jug
+  description: Extremely concentrated wake up juice. Handle with care.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Espresso
+        Quantity: 240
+  - type: Label
+    localizedLabel: reagent-name-espresso

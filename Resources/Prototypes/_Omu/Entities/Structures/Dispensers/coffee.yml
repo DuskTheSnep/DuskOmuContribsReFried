@@ -1,0 +1,58 @@
+- type: entity
+  parent: ReagentDispenserBase
+  id: CoffeeDispenserEmpty
+  name: coffee master 3000
+  description: The only thing that can get some workers though the day, a coffee maker on steroids!
+  suffix: Empty
+  components:
+  - type: Sprite
+    sprite: _Omu/Structures/smalldispensers.rsi
+    drawdepth: SmallObjects
+    state: coffee_master
+  - type: Storage
+    openOnActivate: false
+    whitelist:
+      tags:
+      - DrinkBottle
+  - type: Transform
+    noRot: false
+  - type: Machine
+    board: SodaDispenserMachineCircuitboard
+  - type: GuideHelp
+    guides:
+    - Bartender
+    - Drinks
+
+- type: entity
+  parent: CoffeeDispenserEmpty
+  id: CoffeeDispenser
+  suffix: Filled
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DrinkCoffeeJug
+        - id: DrinkEspressoJug
+        - id: DrinkCreamCartonXL
+        - id: DrinkSugarJug
+        - id: DrinkMilkJug
+        - id: DrinkSoyMilkJug
+
+- type: entity # Smaller coffee machine, meant to be put in non-bar places, mainly the bridge.
+  parent: CoffeeDispenserEmpty
+  id: CoffeeDispenserSmall
+  name: coffee machine
+  description: The only thing that can get some workers though the day, the coffee maker is the station's most valuable resource.
+  suffix: small
+  components:
+  - type: Sprite
+    sprite: _Omu/Structures/smalldispensers.rsi
+    drawdepth: SmallObjects
+    state: coffee
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: DrinkCoffeeJug
+        - id: DrinkCreamCartonXL

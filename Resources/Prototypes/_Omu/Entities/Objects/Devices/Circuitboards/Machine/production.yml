@@ -1,0 +1,16 @@
+- type: entity
+  id: CoffeeDispenserMachineCircuitboard
+  parent: BaseMachineCircuitboard
+  name: coffee master machine board
+  description: A machine printed circuit board for a Coffee Master 3000.
+  components:
+    - type: Sprite
+      state: service
+    - type: MachineBoard
+      prototype: CoffeeDispenserEmpty
+      stackRequirements:
+        Plastic: 5
+      tagRequirements:
+          GlassBeaker:
+            amount: 1
+            defaultPrototype: Beaker

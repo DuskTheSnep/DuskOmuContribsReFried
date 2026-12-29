@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Taken from Aurorastation at commit https://github.com/Aurorastation/Aurora.3/commit/a77a96cbe4973a583dca83f394212580dc30b280",
+  "size": {
+    "x": 48,
+    "y": 48
+  },
+  "states": [
+    {
+      "name": "coffee",
+      "directions": 4
+    },
+    {
+      "name": "coffee_master",
+      "directions": 4
+    }
+  ]
+}

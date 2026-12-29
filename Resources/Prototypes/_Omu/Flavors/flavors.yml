@@ -2,3 +2,8 @@
   id: steamed-milk
   flavorType: Complex
   description: flavor-complex-steamed-milk
+
+- type: flavor
+  id: espresso
+  flavorType: Complex
+  description: flavor-complex-espresso

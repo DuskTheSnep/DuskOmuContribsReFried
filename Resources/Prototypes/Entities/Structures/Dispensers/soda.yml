@@ -34,9 +34,9 @@
       storagebase: !type:AllSelector
         children:
         - id: DrinkCoconutWaterJug
-        - id: DrinkCoffeeJug
+        #- id: DrinkCoffeeJug # Omustation
         - id: DrinkColaBottleFull
-        - id: DrinkCreamCartonXL
+        #- id: DrinkCreamCartonXL # Omustation
         - id: DrinkDrGibbJug
         - id: DrinkEnergyDrinkJug
         - id: DrinkGreenTeaJug
@@ -48,13 +48,13 @@
         - id: DrinkJuicePineappleJug
         - id: DrinkJuiceTomatoJug
         - id: DrinkLemonLimeJug
-        - id: DrinkMilkJug
+        #- id: DrinkMilkJug # Omustation
         - id: DrinkRootBeerJug
         - id: DrinkSodaWaterBottleFull
         - id: DrinkSolDryJug
         - id: DrinkSpaceMountainWindBottleFull
         - id: DrinkSpaceUpBottleFull
-        - id: DrinkSugarJug
+        #- id: DrinkSugarJug # Omustation
         - id: DrinkTeaJug
         - id: DrinkTonicWaterBottleFull
         - id: DrinkWaterMelonJuiceJug

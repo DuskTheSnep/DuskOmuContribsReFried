@@ -488,13 +488,22 @@
   id: DrinkCoffee
   suffix: coffee
   components:
+  # Omustation start
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  # Omustation end
   - type: Solution
     solution:
       reagents:
       - ReagentId: Coffee
         Quantity: 30
   - type: Icon
-    sprite: Objects/Consumable/Drinks/coffee.rsi
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi # Omustation
     state: icon
 
 - type: entity

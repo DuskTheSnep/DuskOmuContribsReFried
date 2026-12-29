@@ -20,11 +20,11 @@
         time: 2
         type: Remove
   metamorphicSprite:
-    sprite: Objects/Consumable/Drinks/coffeeglass.rsi
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi # Omustation
     state: icon_empty
-  metamorphicMaxFillLevels: 4
+  metamorphicMaxFillLevels: 3 # Omustation
   metamorphicFillBaseName: fill-
-  metamorphicChangeColor: false
+  metamorphicChangeColor: true # Omustation
 
 - type: reagent
   id: HotCocoa

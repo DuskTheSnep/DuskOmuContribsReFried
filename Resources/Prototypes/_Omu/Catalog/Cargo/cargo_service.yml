@@ -1,0 +1,9 @@
+- type: cargoProduct
+  id: ServiceCoffeeDispenser
+  icon:
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon
+  product: CrateServiceCoffeeDispenser
+  cost: 650
+  category: cargoproduct-category-name-service
+  group: market

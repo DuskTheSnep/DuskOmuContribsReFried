@@ -14,3 +14,24 @@
   - type: Icon
     sprite: Objects/Consumable/Drinks/glass_white.rsi
     state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkEspresso
+  suffix: espresso
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Espresso
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon

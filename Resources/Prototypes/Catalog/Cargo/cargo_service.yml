@@ -124,7 +124,7 @@
     sprite: Objects/Consumable/Drinks/generic_jug.rsi
     state: icon
   product: CrateServiceSodaDispenser
-  cost: 850
+  cost: 800 # Omustation - Reduced price to account for moved items.
   category: cargoproduct-category-name-service
   group: market
 

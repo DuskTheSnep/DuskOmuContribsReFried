@@ -1,0 +1,6 @@
+# Bar
+
+- type: latheRecipe
+  parent: [ BaseCircuitboardRecipe, BaseServiceMachineRecipeCategory ]
+  id: CoffeeDispenserMachineCircuitboard
+  result: CoffeeDispenserMachineCircuitboard
