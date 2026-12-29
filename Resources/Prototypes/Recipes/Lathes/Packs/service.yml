@@ -37,7 +37,7 @@
   - ElectricGrillMachineCircuitboard
   - BoozeDispenserMachineCircuitboard
   - SodaDispenserMachineCircuitboard
-  - CoffeeDispenserMachineCircuitboard # Omu
+  - CoffeeDispenserMachineCircuitboard # Omustation
   - SmartFridgeCircuitboard
 
 - type: latheRecipePack

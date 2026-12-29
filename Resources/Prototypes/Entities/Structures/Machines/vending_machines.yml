@@ -471,15 +471,15 @@
   - type: VendingMachine
     pack: HotDrinksMachineInventory
     initialStockQuality: 0.33
-  # Omustation start
   - type: VendingMachineEject
+    # Omustation start
     ejectDelay: 2
     soundVend: !type:SoundPathSpecifier
       path: /Audio/_Omu/Machines/machine_vend_hot_drink.ogg
       params:
         volume: -4
         variation: 0.05
-  # Omustation end
+    # Omustation end
   - type: VendingMachineVisuals
     ejectState: eject-unshaded
     denyState: deny-unshaded
