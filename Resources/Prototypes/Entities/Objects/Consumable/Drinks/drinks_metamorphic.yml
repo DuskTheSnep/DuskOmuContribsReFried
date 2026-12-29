@@ -1782,7 +1782,7 @@
         - ReagentId: Tea
           Quantity: 30
   - type: Icon
-    sprite: Objects/Consumable/Drinks/teaglass.rsi
+    sprite: _Omu/Objects/Consumable/Drinks/teaglass.rsi # Omustation
     state: icon
 
 - type: entity
