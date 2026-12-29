@@ -346,7 +346,7 @@
       max: 200
     destroyAfter: true
     interactionTime: 1.5
-    successTriggerSound: /Audio/Machines/machine_vend.ogg
+    successTriggerSound: /Audio/_Omu/Machines/machine_vend.ogg # Omustation
     whitelist:
       components:
       - Cash
@@ -359,7 +359,7 @@
   - type: XATInteractWith
     destroyAfter: true
     interactionTime: 1.5
-    successTriggerSound: /Audio/Machines/machine_vend.ogg
+    successTriggerSound: /Audio/_Omu/Machines/machine_vend.ogg # Omustation
     whitelist:
       components:
       - TechnologyDisk

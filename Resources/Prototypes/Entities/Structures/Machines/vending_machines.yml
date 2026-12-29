@@ -255,6 +255,14 @@
   components:
   - type: VendingMachine
     pack: BoozeOMatInventory
+  # Omustation start
+  - type: VendingMachineEject
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_can.ogg
+      params:
+        volume: -4
+        variation: 0.05
+  # Omustation end
   - type: VendingMachineVisuals
     denyState: deny-unshaded
     loopDenyAnimation: false
@@ -463,9 +471,15 @@
   - type: VendingMachine
     pack: HotDrinksMachineInventory
     initialStockQuality: 0.33
+  # Omustation start
   - type: VendingMachineEject
-    ejectDelay: 5
-    soundVend: /Audio/Machines/machine_vend_hot_drink.ogg
+    ejectDelay: 2
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_hot_drink.ogg
+      params:
+        volume: -4
+        variation: 0.05
+  # Omustation end
   - type: VendingMachineVisuals
     ejectState: eject-unshaded
     denyState: deny-unshaded
@@ -502,7 +516,14 @@
     pack: RobustSoftdrinksInventory
     initialStockQuality: 0.33
   - type: VendingMachineEject
-    ejectDelay: 1.9
+    # Omustation start
+    #ejectDelay: 1.9
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_can.ogg
+      params:
+        volume: -4
+        variation: 0.05
+    # Omustation end
   - type: VendingMachineVisuals
     ejectState: eject-unshaded
     denyState: deny-unshaded
@@ -644,7 +665,14 @@
     pack: ShamblersJuiceInventory
     initialStockQuality: 0.33
   - type: VendingMachineEject
-    ejectDelay: 1.9
+    # Omustation start
+    #ejectDelay: 1.9
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_can.ogg
+      params:
+        volume: -4
+        variation: 0.05
+    # Omustation end
   - type: VendingMachineVisuals
     ejectState: eject-unshaded
     denyState: deny-unshaded
@@ -675,7 +703,14 @@
     pack: PwrGameInventory
     initialStockQuality: 0.33
   - type: VendingMachineEject
-    ejectDelay: 1.9
+    # Omustation start
+    #ejectDelay: 1.9
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_can.ogg
+      params:
+        volume: -4
+        variation: 0.05
+    # Omustation end
   - type: VendingMachineVisuals
     ejectState: eject-unshaded
     denyState: deny-unshaded
@@ -708,7 +743,14 @@
     pack: DrGibbInventory
     initialStockQuality: 0.33
   - type: VendingMachineEject
-    ejectDelay: 1.9
+    # Omustation start
+    #ejectDelay: 1.9
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_can.ogg
+      params:
+        volume: -4
+        variation: 0.05
+    # Omustation end
   - type: VendingMachineVisuals
     ejectState: eject-unshaded
     denyState: deny-unshaded
@@ -751,7 +793,14 @@
     pack: SmiteInventory
     initialStockQuality: 0.33
   - type: VendingMachineEject
-    ejectDelay: 1.9
+    # Omustation start
+    #ejectDelay: 1.9
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_can.ogg
+      params:
+        volume: -4
+        variation: 0.05
+    # Omustation end
   - type: VendingMachineVisuals
     ejectState: eject-unshaded
     denyState: deny-unshaded
@@ -1191,6 +1240,14 @@
   - type: VendingMachine
     pack: BodaInventory
     initialStockQuality: 0.33
+  # Omustation start
+  - type: VendingMachineEject
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_can.ogg
+      params:
+        volume: -4
+        variation: 0.05
+  # Omustation end
   - type: VendingMachineVisuals
     ejectState: eject-unshaded
     denyState: deny-unshaded
@@ -2076,6 +2133,14 @@
   components:
   - type: VendingMachine
     pack: TankDispenserEVAInventory
+    # Omustation start
+  - type: VendingMachineEject
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_can.ogg
+      params:
+        volume: -4
+        variation: 0.05
+  # Omustation end
   - type: Sprite
     sprite: Structures/Machines/VendingMachines/tankdispenser.rsi #TODO add visualiser for remaining tanks as layers
     state: dispenser
@@ -2089,6 +2154,14 @@
   components:
   - type: VendingMachine
     pack: TankDispenserEngineeringInventory
+    # Omustation start
+  - type: VendingMachineEject
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_can.ogg
+      params:
+        volume: -4
+        variation: 0.05
+  # Omustation end
   - type: Sprite
     sprite: Structures/Machines/VendingMachines/tankdispenser.rsi #TODO add visualiser for remaining tanks as layers
     layers:
@@ -2104,7 +2177,14 @@
   - type: VendingMachine
     pack: ChemVendInventory
   - type: VendingMachineEject
-    ejectDelay: 2
+    # Omustation start
+    ejectDelay: 1.5
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_can.ogg
+      params:
+        volume: -4
+        variation: 0.05
+    # Omustation end
   - type: VendingMachineVisuals
     normalState: normal
     denyState: deny
@@ -2142,7 +2222,14 @@
   - type: VendingMachine
     pack: ChemVendInventorySyndicate
   - type: VendingMachineEject
-    ejectDelay: 2
+    # Omustation start
+    ejectDelay: 1.5
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_can.ogg
+      params:
+        volume: -4
+        variation: 0.05
+    # Omustation end
   - type: VendingMachineVisuals
     normalState: normal
     denyState: deny

@@ -26,7 +26,7 @@
 - type: soundCollection
   id: VendingDispense
   files:
-  - /Audio/Machines/machine_vend.ogg
+  - /Audio/_Omu/Machines/machine_vend.ogg # Omustation
 
 - type: soundCollection
   id: VendingDeny
