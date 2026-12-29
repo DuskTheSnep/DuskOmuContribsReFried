@@ -27,7 +27,7 @@ public sealed partial class VendingMachineEjectComponent : Component
     /// Used by the client to determine how long the eject animation should be played.
     /// </summary>
     [DataField]
-    public TimeSpan EjectDelay = TimeSpan.FromSeconds(1.2);
+    public TimeSpan EjectDelay = TimeSpan.FromSeconds(0.4); // Omustation, Match with new SFX.
 
     [DataField(customTypeSerializer: typeof(TimeOffsetSerializer)), AutoNetworkedField, AutoPausedField]
     public TimeSpan? EjectEnd;
@@ -52,12 +52,12 @@ public sealed partial class VendingMachineEjectComponent : Component
     /// Sound that plays when ejecting an item.
     /// </summary>
     [DataField]
-    public SoundSpecifier SoundVend = new SoundPathSpecifier("/Audio/Machines/machine_vend.ogg")
+    public SoundSpecifier SoundVend = new SoundPathSpecifier("/Audio/_Omu/Machines/machine_vend.ogg") // Omustation
     {
         Params = new AudioParams
         {
             Volume = -4f,
-            Variation = 0.15f
+            Variation = 0.05f // Omustation
         }
     };
 

@@ -1,0 +1,16 @@
+- files: ["machine_vend.ogg"]
+  license: ""CC-BY-SA-3.0"
+  copyright: "Aurorastation, uploaded by @alsoandanswer"
+  source: "https://github.com/Aurorastation/Aurora.3/blob/master/sound/machines/vending/vending_drop.ogg"
+
+- files: ["machine_vend_can.ogg"]
+  license: ""CC-BY-SA-3.0"
+  copyright: "Aurorastation, uploaded by @alsoandanswer"
+  source: "https://github.com/Aurorastation/Aurora.3/blob/master/sound/machines/vending/vending_cans.ogg"
+
+- files: ["machine_vend_hot_drink.ogg"]
+  license: ""CC-BY-SA-3.0"
+  copyright: "Aurorastation, uploaded by @alsoandanswer"
+  source: "https://github.com/Aurorastation/Aurora.3/blob/master/sound/machines/vending/vending_coffee.ogg"
+
+
