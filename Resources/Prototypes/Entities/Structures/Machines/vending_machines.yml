@@ -355,6 +355,14 @@
   components:
   - type: VendingMachine
     pack: ChefvendInventory
+  - type: VendingMachineEject
+    # Omustation start
+    soundVend: !type:SoundPathSpecifier
+      path: /Audio/_Omu/Machines/machine_vend_can.ogg
+      params:
+        volume: -4
+        variation: 0.05
+    # Omustation end
   - type: VendingMachineVisuals
     ejectState: eject-unshaded
   - type: DatasetVocalizer
