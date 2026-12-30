@@ -123,7 +123,7 @@
   name: reagent-name-syrup-berry
   parent: DrinkSyrupSimple
   desc: reagent-desc-syrup-berry
-  flavor: berry
+  flavor: berry-singular
   color: "#c00726"
 
 - type: reagent
@@ -147,7 +147,7 @@
       - !type:HealthChange
         damage:
           types:
-            Poison: 1
+            Poison: 2
 
 - type: reagent
   id: DrinkSyrupStrawberry
@@ -174,28 +174,12 @@
   color: "#ad0042"
 
 - type: reagent
-  id: DrinkSyrupBlackRaspberry
-  name: reagent-name-syrup-black-raspberry
-  parent: DrinkSyrupSimple
-  desc: reagent-desc-syrup-black-raspberry
-  flavor: black-raspberry
-  color: "#1b1618"
-
-- type: reagent
   id: DrinkSyrupBlueRaspberry
   name: reagent-name-syrup-blue-raspberry
   parent: DrinkSyrupSimple
   desc: reagent-desc-syrup-blue-raspberry
   flavor: blue-raspberry
   color: "#21154d"
-
-- type: reagent
-  id: DrinkSyrupGlowberry
-  name: reagent-name-syrup-glowberry
-  parent: DrinkSyrupSimple
-  desc: reagent-desc-syrup-glowberry
-  flavor: glowberry
-  color: "#f3e5ab"
 
 - type: reagent
   id: DrinkSyrupDirtBerry

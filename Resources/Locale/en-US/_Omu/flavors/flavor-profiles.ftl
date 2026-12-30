@@ -2,13 +2,11 @@ flavor-complex-mint = like mint
 flavor-complex-caramel = like caramel
 flavor-complex-vanilla = like vanilla
 flavor-complex-pumpkin-spice = like spiced pumpkin
-flavor-complex-berry = like berry
+flavor-complex-berry-singular = like berry
 flavor-complex-strawberry = like strawberry
 flavor-complex-blueberry = like blueberry
 flavor-complex-raspberry = like raspberry
-flavor-complex-black-raspberry = like black raspberry
 flavor-complex-blue-raspberry = like blue raspberry
-flavor-complex-glowberry = like glowberry
 flavor-complex-dirt-berry = like dirt berry
 flavor-complex-ylpha-berry = like ylpha berry
 

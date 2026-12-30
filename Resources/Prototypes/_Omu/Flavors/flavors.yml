@@ -53,9 +53,9 @@
   description: flavor-complex-pumpkin-spice
 
 - type: flavor
-  id: berry
+  id: berry-singular
   flavorType: Complex
-  description: flavor-complex-berry
+  description: flavor-complex-berry-singular
 
 - type: flavor
   id: strawberry
@@ -73,19 +73,9 @@
   description: flavor-complex-raspberry
 
 - type: flavor
-  id: black-raspberry
-  flavorType: Complex
-  description: flavor-complex-black-raspberry
-
-- type: flavor
   id: blue-raspberry
   flavorType: Complex
   description: flavor-complex-blue-raspberry
-
-- type: flavor
-  id: glowberry
-  flavorType: Complex
-  description: flavor-complex-glowberry
 
 - type: flavor
   id: dirt-berry

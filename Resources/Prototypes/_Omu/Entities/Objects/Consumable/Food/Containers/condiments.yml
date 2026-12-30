@@ -1,0 +1,277 @@
+# Syrup Bottles
+
+- type: entity
+  parent: BaseFoodCondiment
+  id: BaseFoodCondimentSyrup
+  abstract: true
+  name: syrup bottle
+  description: A small plastic bottle used to store syrups.
+  components:
+  - type: Edible
+    edible: Drink
+    solution: food
+    destroyOnEmpty: false
+    utensil: None
+  - type: Solution
+    solution:
+      maxVol: 50
+  - type: RefillableSolution
+    solution: food
+  - type: SolutionTransfer
+    canChangeTransferAmount: true
+    minTransferAmount: 1
+    maxTransferAmount: 20
+  - type: Sprite
+    sprite: _Omu/Objects/Consumable/Food/condiments.rsi
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Food/condiments.rsi
+  - type: PhysicalComposition
+    materialComposition:
+      Plastic: 50
+
+- type: entity
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupSimple
+  name: simple syrup
+  description: Thick, flavorless, pointless, joyless syrup. Needs an extra something-something. Unless you're just trying to feed bees.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupSimple
+        Quantity: 50
+  - type: Sprite
+    state: syrup-simple
+  - type: Icon
+    state: syrup-simple
+  - type: Tag
+    tags:
+    - Ingredient
+
+- type: entity
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupMint
+  name: mint syrup
+  description: Pure mint syrup. Prepare your tastebuds.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupMint
+        Quantity: 50
+  - type: Sprite
+    state: syrup-mint
+  - type: Icon
+    state: syrup-mint
+  - type: Tag
+    tags:
+    - Ingredient
+
+- type: entity
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupChocolate
+  name: chocolate syrup
+  description: Must... resist... urge... to directly... pour... in mouth...
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupChocolate
+        Quantity: 50
+  - type: Sprite
+    state: syrup-chocolate
+  - type: Icon
+    state: syrup-chocolate
+  - type: Tag
+    tags:
+    - Ingredient
+
+- type: entity
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupCaramel
+  name: caramel syrup
+  description: There wasn't enough sugar in your sugar so we added sugar to it.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupCaramel
+        Quantity: 50
+  - type: Sprite
+    state: syrup-caramel
+  - type: Icon
+    state: syrup-caramel
+  - type: Tag
+    tags:
+    - Ingredient
+
+- type: entity
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupVanilla
+  name: vanilla syrup
+  description: A bottle of vanilla flavored syrup. For pancakes, drinks and... whatever else!
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupVanilla
+        Quantity: 50
+  - type: Sprite
+    state: syrup-vanilla
+  - type: Icon
+    state: syrup-vanilla
+  - type: Tag
+    tags:
+    - Ingredient
+
+- type: entity
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupPumpkin
+  name: pumpkin spice syrup
+  description: A concentrated, emergency ration of pumpkin spice to apply in case of cold weather.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupPumpkin
+        Quantity: 50
+  - type: Sprite
+    state: syrup-pumpkin
+  - type: Icon
+    state: syrup-pumpkin
+  - type: Tag
+    tags:
+    - Ingredient
+
+- type: entity
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupBerry
+  name: berry syrup
+  description: It's not just berry, it's VERY berry! Which berry? Don't worry about it!
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupBerry
+        Quantity: 50
+  - type: Sprite
+    state: syrup-berry
+  - type: Icon
+    state: syrup-berry
+  - type: Tag
+    tags:
+    - Ingredient
+
+- type: entity
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupStrawberry
+  name: strawberry syrup
+  description: Made with real strawberries! Probably! Somewhere in there, I'm sure!
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupStrawberry
+        Quantity: 50
+  - type: Sprite
+    state: syrup-strawberry
+  - type: Icon
+    state: syrup-strawberry
+  - type: Tag
+    tags:
+    - Ingredient
+
+- type: entity
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupBlueberry
+  name: blueberry syrup
+  description: Da ba dee da be da.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupBlueberry
+        Quantity: 50
+  - type: Sprite
+    state: syrup-blueberry
+  - type: Icon
+    state: syrup-blueberry
+  - type: Tag
+    tags:
+    - Ingredient
+
+- type: entity
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupRaspberry
+  name: raspberry syrup
+  description: Ra ra raspberry concentrated flavoring!
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupRaspberry
+        Quantity: 50
+  - type: Sprite
+    state: syrup-raspberry
+  - type: Icon
+    state: syrup-raspberry
+  - type: Tag
+    tags:
+    - Ingredient
+
+- type: entity
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupBlueRaspberry
+  name: blue raspberry syrup
+  description: Now with extra GMOs!
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupBlueRaspberry
+        Quantity: 50
+  - type: Sprite
+    state: syrup-blue-raspberry
+  - type: Icon
+    state: syrup-blue-raspberry
+  - type: Tag
+    tags:
+    - Ingredient
+
+- type: entity # Tajaran
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupDirtBerry
+  name: dirt berry syrup
+  description: Concentrrrated flavorrr forrr theirrr desserrrts.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupDirtBerry
+        Quantity: 50
+  - type: Sprite
+    state: syrup-dirtberry
+  - type: Icon
+    state: syrup-dirtberry
+  - type: Tag
+    tags:
+    - Ingredient
+
+- type: entity # Skrell
+  parent: BaseFoodCondimentSyrup
+  id: FoodCondimentSyrupYlphaBerry
+  name: ylpha berry syrup
+  description: There's a sticker on the back explaining what Ylpha berries are and where they come from, but the ink is too smudged to read.
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: DrinkSyrupYlphaBerry
+        Quantity: 50
+  - type: Sprite
+    state: syrup-ylphaberry
+  - type: Icon
+    state: syrup-ylphaberry
+  - type: Tag
+    tags:
+    - Ingredient

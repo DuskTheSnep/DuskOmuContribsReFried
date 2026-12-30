@@ -1,0 +1,53 @@
+# Spawners
+- type: entity
+  id: RandomSyrup
+  name: random syrup spawner
+  parent: MarkerBase
+  placement:
+    mode: PlaceFree
+  components:
+  - type: Transform
+    anchored: false
+  - type: Sprite
+    layers:
+      - state: green
+      - sprite: _Omu/Objects/Consumable/Food/condiments.rsi
+        state: syrup-random
+  - type: EntityTableSpawner
+    table: !type:NestedSelector
+      tableId: SyrupTable
+      prob: 0.80
+
+- type: entity
+  id: RandomSyrupAlways
+  parent: RandomSyrup
+  suffix: Guaranteed Spawn
+  components:
+  - type: EntityTableSpawner
+    table: !type:NestedSelector
+      tableId: SyrupTable
+      prob: 1
+
+# Tables
+- type: entityTable
+  id: SyrupTable
+  table: !type:GroupSelector
+    children:
+    # Common
+    - !type:GroupSelector
+      children:
+      - id: FoodCondimentSyrupChocolate
+      - id: FoodCondimentSyrupVanilla
+      - id: FoodCondimentSyrupCaramel
+      - id: FoodCondimentSyrupBerry
+      - id: FoodCondimentSyrupStrawberry
+    # Uncommon
+    - !type:GroupSelector
+      weight: 0.5
+      children:
+      - id: FoodCondimentSyrupRaspberry
+      - id: FoodCondimentSyrupBlueberry
+      - id: FoodCondimentSyrupBlueRaspberry
+      - id: FoodCondimentSyrupPumpkin
+      - id: FoodCondimentSyrupDirtBerry
+      - id: FoodCondimentSyrupYlphaBerry

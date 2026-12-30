@@ -118,7 +118,7 @@
   suffix: Soap
   components:
   - type: Sprite
-    layers:
+    layers: # No label
     - state: syrup
     - state: syrup1
       map: [ "enum.SolutionContainerLayers.Fill" ]
@@ -275,19 +275,6 @@
 
 - type: entity
   parent: DrinkSyrupBottle
-  id: DrinkSyrupBottleBlackRaspberry
-  suffix: Black Raspberry
-  components:
-  - type: Label
-    localizedLabel: pump-label-black-raspberry
-  - type: Solution
-    solution:
-      reagents:
-      - ReagentId: DrinkSyrupBlackRaspberry
-        Quantity: 60
-
-- type: entity
-  parent: DrinkSyrupBottle
   id: DrinkSyrupBottleBlueRaspberry
   suffix: Blue Raspberry
   components:
@@ -297,19 +284,6 @@
     solution:
       reagents:
       - ReagentId: DrinkSyrupBlueRaspberry
-        Quantity: 60
-
-- type: entity
-  parent: DrinkSyrupBottle
-  id: DrinkSyrupBottleGlowberry
-  suffix: Glowberry
-  components:
-  - type: Label
-    localizedLabel: pump-label-glowberry
-  - type: Solution
-    solution:
-      reagents:
-      - ReagentId: DrinkSyrupGlowberry
         Quantity: 60
 
 - type: entity

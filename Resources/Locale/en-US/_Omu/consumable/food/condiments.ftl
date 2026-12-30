@@ -25,12 +25,8 @@ reagent-name-syrup-blueberry = blueberry syrup
 reagent-desc-syrup-blueberry = Thick blueberry syrup used to flavor drinks. Da ba dee da ba dai.
 reagent-name-syrup-raspberry = raspberry syrup
 reagent-desc-syrup-raspberry = Thick raspberry syrup used to flavor drinks. Ra ra raspberry!
-reagent-name-syrup-black-raspberry = black raspberry syrup
-reagent-desc-syrup-black-raspberry = Thick black raspberry syrup used to flavor drinks.
 reagent-name-syrup-blue-raspberry = blue raspberry syrup
 reagent-desc-syrup-blue-raspberry = Thick blue raspberry syrup used to flavor drinks. Now with extra GMOs!
-reagent-name-syrup-glowberry = glowberry syrup
-reagent-desc-syrup-glowberry = Thick glowberry syrup used to flavor drinks.
 reagent-name-syrup-poison-berry = poison berry syrup
 reagent-desc-syrup-poison-berry = Thick poison berry syrup used to "flavor" drinks. They'll never taste it coming.
 

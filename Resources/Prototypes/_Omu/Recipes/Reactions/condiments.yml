@@ -103,16 +103,6 @@
   products:
     DrinkSyrupPoisonBerry: 5
 
-#- type: reaction # TODO add glowberries
-#  id: SyrupGlowberry
-#  reactants:
-#    JuiceGlowBerry:
-#      amount: 2
-#    DrinkSyrupSimple:
-#      amount: 3
-#  products:
-#    DrinkSyrupGlowberry: 5
-
 #- type: reaction # TODO add dirt berries
 #  id: SyrupGlowberry
 #  reactants:
@@ -165,19 +155,9 @@
     DrinkSyrupRaspberry: 5
 
 - type: reaction
-  id: SyrupBlackRaspberry
-  reactants:
-    DrinkSyrupRaspberry:
-      amount: 5
-    DrinkSyrupSimple:
-      amount: 1
-  products:
-    DrinkSyrupBlackRaspberry: 5
-
-- type: reaction
   id: SyrupBlueRaspberry
   reactants:
-    DrinkSyrupBlackRaspberry:
+    DrinkSyrupRaspberry:
       amount: 5
     DrinkSyrupSimple:
       amount: 1
