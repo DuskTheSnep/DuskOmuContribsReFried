@@ -622,6 +622,13 @@
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: true
   fizziness: 0.3
+  # Omustation start
+  metabolisms:
+    Digestion:
+      metabolites:
+        Caffeine: 0.4
+        Theobromine: 0.15
+  # Omustation end
 
 - type: reagent
   id: Mopwata

@@ -222,6 +222,7 @@
     Digestion:
       metabolites:
         Caffeine: 0.1
+        Theobromine: 0.02
   # Omustation end
   metamorphicSprite:
     sprite: Objects/Consumable/Drinks/coffeeliqueurglass.rsi
