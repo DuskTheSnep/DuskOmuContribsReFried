@@ -1,0 +1,53 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "TBD",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "syrup-simple"
+        },
+        {
+            "name": "syrup-mint"
+        },
+        {
+            "name": "syrup-berry"
+        },
+        {
+            "name": "syrup-blueberry"
+        },
+        {
+            "name": "syrup-blue-raspberry"
+        },
+        {
+            "name": "syrup-caramel"
+        },
+        {
+            "name": "syrup-chocolate"
+        },
+        {
+            "name": "syrup-dirtberry"
+        },
+        {
+            "name": "syrup-pumpkin"
+        },
+        {
+            "name": "syrup-raspberry"
+        },
+        {
+            "name": "syrup-strawberry"
+        },
+        {
+            "name": "syrup-vanilla"
+        },
+        {
+            "name": "syrup-ylphaberry"
+        },
+        {
+            "name": "syrup-random"
+        }
+    ]
+}
