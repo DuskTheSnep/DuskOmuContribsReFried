@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Taken from Aurorastation at commit https://github.com/Aurorastation/Aurora.3/commit/d469e93fc3d1a1b5d63551c33452d538085f447a. Inhands by DuskTheSnep",
+  "states": [
+    {
+      "name": "pitcher"
+    },
+    {
+      "name": "pitcher1"
+    },
+    {
+      "name": "pitcher2"
+    },
+    {
+      "name": "pitcher3"
+    },
+    {
+      "name": "pitcher4"
+    },
+    {
+      "name": "pitcher5"
+    },
+    {
+      "name": "inhand-left",
+      "directions": 4
+    },
+    {
+      "name": "inhand-right",
+      "directions": 4
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+- type: entity
+  name: carafe # izzwu held me at gunpoint to change it from "Pitcher"
+  parent: [SolutionNormal, BaseBeaker]
+  description: Everyone's best friend in the morning. Basically a pitcher, but the name sounds fancier.
+  id: DrinkCarafeEmpty
+  components:
+  - type: Sprite
+    sprite: _Omu/Objects/Consumable/Drinks/pitcher.rsi
+    layers:
+    - state: pitcher
+    - state: pitcher1
+      map: ["enum.SolutionContainerLayers.Fill"]
+      visible: false
+  - type: Item
+    size: Normal
+    sprite: _Omu/Objects/Consumable/Drinks/pitcher.rsi
+  - type: Appearance
+  - type: SolutionContainerVisuals
+    maxFillLevels: 5
+    fillBaseName: pitcher
+    inHandsMaxFillLevels: 0
+    inHandsFillBaseName: -fill-
+  - type: PhysicalComposition
+    materialComposition:
+      Glass: 100
+  - type: StaticPrice
+    price: 20
+
+- type: entity
+  parent: DrinkCarafeEmpty
+  id: DrinkCarafeCoffee
+  suffix: Coffee
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Coffee
+        Quantity: 120
