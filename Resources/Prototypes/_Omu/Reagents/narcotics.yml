@@ -5,7 +5,7 @@
   desc: reagent-desc-caffeine
   physicalDesc: reagent-physical-desc-powdery
   flavor: bitter
-  color: "#eaeaea"
+  color: "#f9edea"
   boilingPoint: 711 # Caffeine sublimates instead of boiling. Theobromine does the same, so it was given an arbitrary high number. The same is done here.
   meltingPoint: 511
   metabolisms:

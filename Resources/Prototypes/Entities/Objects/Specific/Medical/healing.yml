@@ -538,7 +538,7 @@
   - type: Pill
     pillType: 8
   - type: Sprite
-    state: pill9
+    state: pill7 # Omustation
   - type: Label
     localizedLabel: pill-label-potassium-iodide-20u
   - type: Solution
@@ -884,6 +884,11 @@
         - id: StrangePill
           weight: 0.75
           amount: 1, 6
+        # Omustation start
+        - id: PillCaffeine
+          weight: 0.75
+          amount: 1, 6
+        # Omustation end
 
 # Syringes
 - type: entity

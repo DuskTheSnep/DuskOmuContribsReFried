@@ -1,0 +1,31 @@
+- type: entity
+  name: pill
+  suffix: Caffeine 10u
+  parent: Pill
+  id: PillCaffeine
+  components:
+  - type: Pill
+    pillType: 8
+  - type: Sprite
+    state: pill9
+  - type: Label
+    localizedLabel: pill-label-caffeine-10u
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Caffeine
+        Quantity: 10
+
+- type: entity
+  name: pill canister
+  parent: PillCanister
+  id: PillCanisterCaffeine
+  suffix: Caffeine 10u, 5
+  components:
+  - type: Label
+    localizedLabel: pill-label-caffeine-10u
+  - type: EntityTableContainerFill
+    containers:
+      storagebase:
+        id: PillCaffeine
+        amount: 5
