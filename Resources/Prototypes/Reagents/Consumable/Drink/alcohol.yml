@@ -216,7 +216,13 @@
   desc: reagent-desc-coffeeliqueur
   physicalDesc: reagent-physical-desc-cloudy
   flavor: coffeeliquor
-  color: "#664300"
+  # Omustation start
+  color: "#6A4E30"
+  metabolisms:
+    Digestion:
+      metabolites:
+        Caffeine: 0.1
+  # Omustation end
   metamorphicSprite:
     sprite: Objects/Consumable/Drinks/coffeeliqueurglass.rsi
     state: icon_empty
@@ -1804,6 +1810,7 @@
       metabolites:
         Ethanol: 0.2
         Theobromine: 0.1
+        Caffeine: 0.3 # Omustation
       effects:
         - !type:Satiate
           satiationType: Thirst
@@ -1833,6 +1840,7 @@
       metabolites:
         Ethanol: 0.3
         Theobromine: 0.1
+        Caffeine: 0.2 # Omustation
       effects:
         - !type:Satiate
           satiationType: Thirst
@@ -1862,6 +1870,7 @@
       metabolites:
         Ethanol: 0.2
         Theobromine: 0.1
+        Caffeine: 0.2 # Omustation
       effects:
         - !type:Satiate
           satiationType: Thirst
@@ -1891,6 +1900,7 @@
       metabolites:
         Ethanol: 0.3
         Theobromine: 0.1
+        Caffeine: 0.2 # Omustation
       effects:
         - !type:Satiate
           satiationType: Thirst
@@ -1920,6 +1930,7 @@
       metabolites:
         Ethanol: 0.14
         Theobromine: 0.1
+        Caffeine: 0.2 # Omustation
       effects:
         - !type:Satiate
           satiationType: Thirst
@@ -1949,6 +1960,7 @@
       metabolites:
         Ethanol: 0.3
         Theobromine: 0.1
+        Caffeine: 0.2 # Omustation
       effects:
         - !type:Satiate
           satiationType: Thirst

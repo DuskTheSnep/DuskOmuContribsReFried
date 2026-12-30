@@ -416,9 +416,9 @@
           type: [ Animal, Arachnid ] # Applying damage to the mobs with lower metabolism capabilities
         damage:
           types:
-            Poison: 0.4
+            Poison: 0.2 # Omustation - Nerf due to caffeine existing. Usually found together, so their effects stack.
       - !type:Vomit
-        probability: 0.04 #Scaled for time, not metabolismrate.
+        probability: 0.02 #Scaled for time, not metabolismrate. # Omustation
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Animal, Arachnid ]

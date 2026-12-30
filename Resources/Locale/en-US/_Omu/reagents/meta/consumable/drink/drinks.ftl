@@ -10,7 +10,7 @@ reagent-name-steamed-milk = steamed milk
 reagent-desc-steamed-milk = A frothy opaque white liquid made by adding steam to milk.
 
 reagent-name-espresso = espresso
-reagent-desc-espresso = A strong coffee made by passing nearly boiling water through coffee seeds at high pressure.
+reagent-desc-espresso = A strong coffee made by passing nearly boiling water through coffee seeds at high pressure. Usually drank in shots due to its high caffeination
 reagent-name-macchiato = macchiato
 reagent-desc-macchiato = Espresso with a small amount of added milk, said to add a touch of sweetness.
 reagent-name-cappuccino = cappuccino

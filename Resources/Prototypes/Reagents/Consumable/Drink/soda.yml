@@ -92,6 +92,7 @@
   metabolisms:
     Digestion:
       metabolites:
+        Caffeine: 0.2 # Omustation
         Theobromine: 0.2
       effects:
       - !type:Satiate

@@ -1,0 +1,95 @@
+- type: reagent
+  id: Caffeine
+  name: reagent-name-caffeine
+  group: Narcotics
+  desc: reagent-desc-caffeine
+  physicalDesc: reagent-physical-desc-powdery
+  flavor: bitter
+  color: "#eaeaea"
+  boilingPoint: 711 # Caffeine sublimates instead of boiling. Theobromine does the same, so it was given an arbitrary high number. The same is done here.
+  meltingPoint: 511
+  metabolisms:
+    Bloodstream:
+      metabolismRate: 0.1
+      effects:
+      # Helpful
+      - !type:MovementSpeedModifier
+        conditions:
+        - !type:ReagentCondition
+          reagent: Caffeine
+          max: 15
+        walkSpeedModifier: 1.05
+        sprintSpeedModifier: 1.05
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectDrowsiness
+        time: 2
+        type: Remove
+      - !type:ResetNarcolepsy
+        conditions:
+        - !type:ReagentCondition
+          reagent: Caffeine
+          min: 5
+      # Harmful
+      - !type:MovementSpeedModifier
+        conditions:
+        - !type:ReagentCondition
+          reagent: Caffeine
+          min: 15
+        walkSpeedModifier: 0.9
+        sprintSpeedModifier: 0.9
+      - !type:Jitter
+        conditions:
+        - !type:ReagentCondition
+          reagent: Caffeine
+          min: 12
+      - !type:PopupMessage
+        conditions:
+        - !type:ReagentCondition
+          reagent: Caffeine
+          min: 12
+        visualType: Small
+        messages: [ "ephedrine-effect-heart-pounds" ]
+        type: Local
+        probability: 0.02
+      - !type:PopupMessage
+        conditions:
+        - !type:ReagentCondition
+          reagent: Caffeine
+          min: 15
+        visualType: SmallCaution
+        messages: [ "ephedrine-effect-tight-pain" ]
+        type: Local
+        probability: 0.05
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentCondition
+          reagent: Caffeine
+          min: 15
+        - !type:MetabolizerTypeCondition
+          type: [ Animal, Arachnid ]
+          inverted: true
+        damage:
+          types:
+            Poison: 0.2
+      - !type:Vomit
+        probability: 0.04
+        conditions:
+        - !type:ReagentCondition
+          reagent: Caffeine
+          min: 15
+        - !type:MetabolizerTypeCondition
+          type: [ Animal, Arachnid ]
+          inverted: true
+      # Harmful - Animal
+      - !type:HealthChange
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Animal, Arachnid ] # Caffeine is also toxic to them LOL
+        damage:
+          types:
+            Poison: 0.4
+      - !type:Vomit
+        probability: 0.04
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Animal, Arachnid ]

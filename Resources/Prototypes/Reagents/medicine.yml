@@ -1572,6 +1572,9 @@
       - !type:AdjustReagent
         reagent: MindbreakerToxin
         amount: -3.0
+      - !type:AdjustReagent # Omustation
+        reagent: Caffeine
+        amount: -3.0
 
 - type: reagent
   id: Heparin

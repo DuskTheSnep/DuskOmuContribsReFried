@@ -1,31 +1,26 @@
 - type: reagent
   id: Coffee
   name: reagent-name-coffee
-  parent: BaseDrink
+  parent: BaseCoffee # Omustation
   desc: reagent-desc-coffee
   physicalDesc: reagent-physical-desc-aromatic
   flavor: coffee
   color: "#664300"
   recognizable: true
-  metabolisms:
-    Digestion:
-      metabolites:
-        Theobromine: 0.1
-      effects:
-      # Omustation start
-      - !type:Jitter
-        conditions:
-        - !type:ReagentCondition
-          reagent: Coffee
-          min: 30
-      # Omustation end
-      - !type:Satiate
-        satiationType: Thirst
-        factor: 2
-      - !type:ModifyStatusEffect
-        effectProto: StatusEffectDrowsiness
-        time: 2
-        type: Remove
+# Omustation start - Replaced by BaseCoffee
+#  metabolisms:
+#    Digestion:
+#      metabolites:
+#        Theobromine: 0.1
+#      effects:
+#      - !type:Satiate
+#        satiationType: Thirst
+#        factor: 2
+#      - !type:ModifyStatusEffect
+#        effectProto: StatusEffectDrowsiness
+#        time: 2
+#        type: Remove
+# Omustation end
   metamorphicSprite:
     sprite: _Omu/Objects/Consumable/Drinks/mug.rsi # Omustation
     state: icon_empty
@@ -94,39 +89,29 @@
 
 - type: reagent
   id: CafeLatte
-  name: reagent-name-caffe-latte # Omustation
-  parent: BaseDrink
-  desc: reagent-desc-caffe-latte # Omustation
-  physicalDesc: reagent-physical-desc-creamy
   # Omustation start
+  name: reagent-name-caffe-latte
+  parent: BaseCoffee
+  desc: reagent-desc-caffe-latte
+  physicalDesc: reagent-physical-desc-creamy # Except this
   flavor: caffe-latte
   color: "#9B5E17"
   metamorphicSprite:
     sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill- # And this
+  metamorphicChangeColor: true
+  #metabolisms: # Replaced by BaseCoffee
+  #  Digestion:
+  #    - !type:Satiate
+  #      satiationType: Thirst
+  #      factor: 2
+  #    - !type:ModifyStatusEffect
+  #      effectProto: StatusEffectDrowsiness
+  #      time: 2
+  #      type: Remove
   # Omustation end
-  metamorphicFillBaseName: fill-
-  metamorphicChangeColor: true # Omustation
-  metabolisms:
-    Digestion:
-      # Omustation start
-      metabolites:
-        Theobromine: 0.1
-      effects:
-      - !type:Jitter
-        conditions:
-        - !type:ReagentCondition
-          reagent: CafeLatte
-          min: 30
-      # Omustation end
-      - !type:Satiate
-        satiationType: Thirst
-        factor: 2
-      - !type:ModifyStatusEffect
-        effectProto: StatusEffectDrowsiness
-        time: 2
-        type: Remove
 
 - type: reagent
   id: GreenTea
@@ -169,7 +154,7 @@
 - type: reagent
   id: IcedCoffee
   name: reagent-name-iced-coffee
-  parent: BaseDrink
+  parent: BaseCoffee # Omustation
   desc: reagent-desc-iced-coffee
   physicalDesc: reagent-physical-desc-aromatic
   flavor: coffee
@@ -180,25 +165,20 @@
   metamorphicMaxFillLevels: 5
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
-  metabolisms:
-    Digestion:
-      metabolites:
-        Theobromine: 0.1
-      effects:
-      # Omustation start
-      - !type:Jitter
-        conditions:
-        - !type:ReagentCondition
-          reagent: IcedCoffee
-          min: 30
-      # Omustation end
-      - !type:Satiate
-        satiationType: Thirst
-        factor: 2
-      - !type:ModifyStatusEffect
-        effectProto: StatusEffectDrowsiness
-        time: 2
-        type: Remove
+  # Omustation start - Replaced by BaseCoffee
+  #metabolisms:
+  #  Digestion:
+  #    metabolites:
+  #      Theobromine: 0.1
+  #    effects:
+  #    - !type:Satiate
+  #      satiationType: Thirst
+  #      factor: 2
+  #    - !type:ModifyStatusEffect
+  #      effectProto: StatusEffectDrowsiness
+  #      time: 2
+  #      type: Remove
+  # Omustation end
 
 - type: reagent
   id: IcedGreenTea
@@ -413,7 +393,7 @@
 - type: reagent
   id: SoyLatte
   name: reagent-name-soy-latte
-  parent: BaseDrink
+  parent: BaseCoffee
   desc: reagent-desc-soy-latte-omu # Omustation
   physicalDesc: reagent-physical-desc-strong-smelling
   # Omustation start
@@ -423,28 +403,18 @@
     sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill- # Except this
+  metamorphicChangeColor: true
+  #metabolisms: # Replaced by BaseCoffee
+  #  Digestion:
+  #    - !type:Satiate
+  #      satiationType: Thirst
+  #      factor: 2
+  #    - !type:ModifyStatusEffect
+  #      effectProto: StatusEffectDrowsiness
+  #      time: 2
+  #      type: Remove
   # Omustation end
-  metamorphicFillBaseName: fill-
-  metamorphicChangeColor: true # Omustation
-  metabolisms:
-    Digestion:
-      # Omustation start
-      metabolites:
-        Theobromine: 0.1
-      effects:
-      - !type:Jitter
-        conditions:
-        - !type:ReagentCondition
-          reagent: SoyLatte
-          min: 30
-      # Omustation end
-      - !type:Satiate
-        satiationType: Thirst
-        factor: 2
-      - !type:ModifyStatusEffect
-        effectProto: StatusEffectDrowsiness
-        time: 2
-        type: Remove
 
 - type: reagent
   id: Tea
@@ -640,7 +610,7 @@
 - type: reagent
   id: Rewriter
   name: reagent-name-rewriter
-  parent: BaseDrink
+  parent: BaseCoffee # Omustation
   desc: reagent-desc-rewriter
   physicalDesc: reagent-physical-desc-strong-smelling
   flavor: sweet

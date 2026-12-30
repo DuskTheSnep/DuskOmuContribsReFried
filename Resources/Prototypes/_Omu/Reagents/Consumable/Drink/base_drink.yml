@@ -1,0 +1,20 @@
+- type: reagent
+  id: BaseCoffee
+  group: Drinks
+  abstract: true
+  slipData:
+    requiredSlipSpeed: 3.5
+  metabolisms:
+    Digestion:
+      metabolites:
+        Caffeine: 0.3
+        Theobromine: 0.1
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2
+  plantMetabolism:
+  - !type:PlantAdjustNutrition
+    amount: 0.1
+  - !type:PlantAdjustWater
+    amount: 0.9
