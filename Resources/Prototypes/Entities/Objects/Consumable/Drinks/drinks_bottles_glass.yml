@@ -198,7 +198,7 @@
       - ReagentId: Grenadine
         Quantity: 120
   - type: Label
-    localizedLabel: reagent-name-grenadine
+    localizedLabel: reagent-name-grenadine-omu # Omustation
   - type: Sprite
     sprite: Objects/Consumable/Drinks/grenadinebottle.rsi
     layers:
@@ -382,7 +382,7 @@
     localizedLabel: reagent-name-tequila
   - type: Sprite
     sprite: Objects/Consumable/Drinks/tequillabottle.rsi
-    
+
 - type: entity
   parent: DrinkBottleTequila
   id: DrinkTequilaBottleFull

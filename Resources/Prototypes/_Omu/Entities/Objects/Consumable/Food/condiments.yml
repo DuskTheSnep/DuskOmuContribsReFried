@@ -1,0 +1,214 @@
+- type: reagent
+  id: CaramelSugar
+  name: reagent-name-caramel-sugar
+  group: Foods
+  desc: reagent-desc-caramel-sugar
+  flavor: caramel-sugar
+  color: "#D99740"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-powdery
+  tileReactions:
+  - !type:SpillTileReaction
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Hunger
+        conditions:
+        - !type:ReagentCondition # Food additive
+          reagent: Nutriment
+          min: 0.1
+        factor: 1
+  footstepSound:
+    collection: FootstepSnow # It's powder, solid reagents just don't exist in SS14
+    params:
+      volume: 5
+
+- type: reagent
+  id: CaramelSauce
+  name: reagent-name-caramel-sauce
+  group: Foods
+  desc: reagent-desc-caramel-sauce
+  flavor: caramel-sauce
+  color: "#E38806"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-sugary
+  viscosity: 0.70 # Sticky, but not quite syrup.
+  tileReactions:
+  - !type:SpillTileReaction
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Hunger
+        conditions:
+        - !type:ReagentCondition # Food additive, slightly stronger due to extra steps
+          reagent: Nutriment
+          min: 0.1
+        factor: 1.5
+  footstepSound:
+    collection: FootstepSlime
+    params:
+      volume: 5
+
+- type: reagent
+  id: DrinkSyrupSimple
+  name: reagent-name-syrup-simple
+  group: Foods
+  desc: reagent-desc-syrup-simple
+  flavor: whiskey # "like molasses"
+  color: "#ccccbb"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-sticky
+  viscosity: 0.55 #Start using syrup to attach your remote recievers to your microwaves!
+  tileReactions:
+  - !type:SpillTileReaction
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Hunger
+        conditions:
+        - !type:ReagentCondition # Food additive
+          reagent: Nutriment
+          min: 0.1
+        factor: 1
+  footstepSound:
+    collection: FootstepSlime
+    params:
+      volume: 6
+
+- type: reagent
+  id: DrinkSyrupMint
+  name: reagent-name-syrup-mint
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-mint
+  flavor: mint
+  color: "#539830"
+
+- type: reagent
+  id: DrinkSyrupChocolate
+  name: reagent-name-syrup-chocolate
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-chocolate
+  flavor: chocolate
+  color: "#542a0c"
+
+- type: reagent
+  id: DrinkSyrupCaramel
+  name: reagent-name-syrup-caramel
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-caramel
+  flavor: caramel
+  color: "#85461e"
+
+- type: reagent
+  id: DrinkSyrupVanilla
+  name: reagent-name-syrup-vanilla
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-vanilla
+  flavor: vanilla
+  color: "#f3e5ab"
+
+- type: reagent
+  id: DrinkSyrupPumpkin
+  name: reagent-name-syrup-pumpkin
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-pumpkin
+  flavor: pumpkin-spice
+  color: "#d88b4c"
+
+- type: reagent
+  id: DrinkSyrupBerry
+  name: reagent-name-syrup-berry
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-berry
+  flavor: berry
+  color: "#c00726"
+
+- type: reagent
+  id: DrinkSyrupPoisonBerry
+  name: reagent-name-syrup-poison-berry
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-poison-berry
+  flavor: poison-berry
+  color: "#d4134e" # near-undetectably similar to regular berry
+  recognizable: false
+  metabolisms:
+    Digestion:
+      effects:
+      - !type:Satiate
+        satiationType: Hunger
+        conditions:
+        - !type:ReagentCondition # Food subtractive
+          reagent: Nutriment
+          min: 0.1
+        factor: -1
+      - !type:HealthChange
+        damage:
+          types:
+            Poison: 1
+
+- type: reagent
+  id: DrinkSyrupStrawberry
+  name: reagent-name-syrup-strawberry
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-strawberry
+  flavor: strawberry
+  color: "#b40000"
+
+- type: reagent
+  id: DrinkSyrupBlueberry
+  name: reagent-name-syrup-blueberry
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-blueberry
+  flavor: blueberry
+  color: "#0a0094"
+
+- type: reagent
+  id: DrinkSyrupRaspberry
+  name: reagent-name-syrup-raspberry
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-raspberry
+  flavor: raspberry
+  color: "#ad0042"
+
+- type: reagent
+  id: DrinkSyrupBlackRaspberry
+  name: reagent-name-syrup-black-raspberry
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-black-raspberry
+  flavor: black-raspberry
+  color: "#1b1618"
+
+- type: reagent
+  id: DrinkSyrupBlueRaspberry
+  name: reagent-name-syrup-blue-raspberry
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-blue-raspberry
+  flavor: blue-raspberry
+  color: "#21154d"
+
+- type: reagent
+  id: DrinkSyrupGlowberry
+  name: reagent-name-syrup-glowberry
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-glowberry
+  flavor: glowberry
+  color: "#f3e5ab"
+
+- type: reagent
+  id: DrinkSyrupDirtBerry
+  name: reagent-name-syrup-dirt-berry
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-dirt-berry
+  flavor: dirt-berry
+  color: "#85572c"
+
+- type: reagent
+  id: DrinkSyrupYlphaBerry
+  name: reagent-name-syrup-ylpha-berry
+  parent: DrinkSyrupSimple
+  desc: reagent-desc-syrup-ylpha-berry
+  flavor: ylpha-berry
+  color: "#790042"

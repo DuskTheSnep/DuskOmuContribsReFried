@@ -1,3 +1,6 @@
+reagent-name-grenadine-omu = grenadine syrup
+reagent-desc-grenadine-omu = Made in the modern day with proper pomegranate substitute. Who uses real fruit, anyways?
+
 reagent-desc-soy-latte-omu = A nice and tasty beverage to enjoy while reading your hippie books.
 reagent-desc-tea-omu = Tasty black tea, it has antioxidants, it's good for you.
 reagent-desc-green-tea-omu = Tasty green tea. It's good for you!

@@ -1,3 +1,23 @@
+flavor-complex-mint = like mint
+flavor-complex-caramel = like caramel
+flavor-complex-vanilla = like vanilla
+flavor-complex-pumpkin-spice = like spiced pumpkin
+flavor-complex-berry = like berry
+flavor-complex-strawberry = like strawberry
+flavor-complex-blueberry = like blueberry
+flavor-complex-raspberry = like raspberry
+flavor-complex-black-raspberry = like black raspberry
+flavor-complex-blue-raspberry = like blue raspberry
+flavor-complex-glowberry = like glowberry
+flavor-complex-dirt-berry = like dirt berry
+flavor-complex-ylpha-berry = like ylpha berry
+
+flavor-complex-poison-berry = vaguely sweet
+
+flavor-complex-caramel-sugar = like toasty sweetness
+flavor-complex-caramel-sauce = like toasty sweet cream
+
+flavor-complex-grenadine = like 100% pure pomegranate
 flavor-complex-white-gilgamesh-omu = like desperation and lactate
 flavor-complex-tea-omu = like tart black tea
 flavor-complex-green-tea = like light, refreshing tea

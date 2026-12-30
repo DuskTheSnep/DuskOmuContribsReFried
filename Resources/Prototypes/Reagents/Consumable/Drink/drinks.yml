@@ -136,12 +136,12 @@
 
 - type: reagent
   id: Grenadine
-  name: reagent-name-grenadine
+  name: reagent-name-grenadine-omu # Omustation
   parent: BaseDrink
-  desc: reagent-desc-grenadine
+  desc: reagent-desc-grenadine # Omustation
   physicalDesc: reagent-physical-desc-dark-red
-  flavor: bitter
-  color: "#EA1D26"
+  flavor: grenadine # Omustation
+  color: "#FF004F" # Omustation
   metamorphicSprite:
     sprite: Objects/Consumable/Drinks/grenadineglass.rsi
     state: icon_empty
@@ -228,7 +228,7 @@
   group: Drinks
   desc: reagent-desc-juice-berry-poison
   physicalDesc: reagent-physical-desc-sickly
-  flavor: bitter
+  flavor: poison-berry # Omustation
   color: "#6600CC"
   metabolisms:
     Digestion:

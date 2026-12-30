@@ -1,0 +1,195 @@
+- type: reaction
+  id: CaramelSugar
+  minTemp: 355
+  reactants:
+    Sugar:
+      amount: 1
+  products:
+    CaramelSugar: 1
+
+- type: reaction
+  id: CaramelSauce
+  priority: 10
+  maxTemp: 355
+  reactants:
+    CaramelSugar:
+      amount: 2
+    Cream:
+      amount: 1
+    DrinkSyrupSimple:
+      amount: 2
+  products:
+    CaramelSauce: 5
+
+- type: reaction
+  id: SyrupSimple
+  minTemp: 303
+  maxTemp: 373
+  reactants:
+    Sugar:
+      amount: 2
+    Water:
+      amount: 2
+  products:
+    DrinkSyrupSimple: 2
+
+- type: reaction
+  id: SyrupMint
+  reactants:
+    FrostOil: # TODO add mint
+      amount: 2
+    DrinkSyrupSimple:
+      amount: 3
+  products:
+    DrinkSyrupMint: 5
+
+- type: reaction
+  id: SyrupChocolate
+  reactants:
+    CocoaPowder:
+      amount: 2
+    DrinkSyrupSimple:
+      amount: 3
+  products:
+    DrinkSyrupChocolate: 5
+
+- type: reaction
+  id: SyrupCaramel
+  reactants:
+    CaramelSugar:
+      amount: 2
+    DrinkSyrupSimple:
+      amount: 3
+  products:
+    DrinkSyrupCaramel: 5
+
+- type: reaction
+  id: SyrupVanilla
+  reactants:
+    IceCream: # TODO add vanilla extract
+      amount: 2
+    DrinkSyrupSimple:
+      amount: 3
+  products:
+    DrinkSyrupVanilla: 5
+
+- type: reaction
+  id: SyrupPumpkin
+  reactants:
+    PumpkinFlesh:
+      amount: 2
+    DrinkSyrupSimple:
+      amount: 3
+  products:
+    DrinkSyrupPumpkin: 5
+
+- type: reaction
+  id: SyrupBerry
+  reactants:
+    JuiceBerry:
+      amount: 2
+    DrinkSyrupSimple:
+      amount: 3
+  products:
+    DrinkSyrupBerry: 5
+
+- type: reaction
+  id: SyrupPoisonBerry
+  reactants:
+    JuiceBerryPoison:
+      amount: 2
+    DrinkSyrupSimple:
+      amount: 3
+  products:
+    DrinkSyrupPoisonBerry: 5
+
+#- type: reaction # TODO add glowberries
+#  id: SyrupGlowberry
+#  reactants:
+#    JuiceGlowBerry:
+#      amount: 2
+#    DrinkSyrupSimple:
+#      amount: 3
+#  products:
+#    DrinkSyrupGlowberry: 5
+
+#- type: reaction # TODO add dirt berries
+#  id: SyrupGlowberry
+#  reactants:
+#    JuiceDirtBerry:
+#      amount: 2
+#    DrinkSyrupSimple:
+#      amount: 3
+#  products:
+#    DrinkSyrupDirtBerry: 5
+
+#- type: reaction # TODO add ylpha berries
+#  id: SyrupYlphaBerry
+#  reactants:
+#    JuiceYlphaBerry:
+#      amount: 2
+#    DrinkSyrupSimple:
+#      amount: 3
+#  products:
+#    DrinkSyrupYlphaBerry: 5
+
+# We have a vague "Berries" instead of specific berries. Until that changes, I have to use this janky workaround.
+- type: reaction
+  id: SyrupStrawberry
+  reactants:
+    DrinkSyrupBerry:
+      amount: 5
+    DrinkSyrupSimple:
+      amount: 1
+  products:
+    DrinkSyrupStrawberry: 5
+
+- type: reaction
+  id: SyrupBlueberry
+  reactants:
+    DrinkSyrupStrawberry:
+      amount: 5
+    DrinkSyrupSimple:
+      amount: 1
+  products:
+    DrinkSyrupBlueberry: 5
+
+- type: reaction
+  id: SyrupRaspberry
+  reactants:
+    DrinkSyrupBlueberry:
+      amount: 5
+    DrinkSyrupSimple:
+      amount: 1
+  products:
+    DrinkSyrupRaspberry: 5
+
+- type: reaction
+  id: SyrupBlackRaspberry
+  reactants:
+    DrinkSyrupRaspberry:
+      amount: 5
+    DrinkSyrupSimple:
+      amount: 1
+  products:
+    DrinkSyrupBlackRaspberry: 5
+
+- type: reaction
+  id: SyrupBlueRaspberry
+  reactants:
+    DrinkSyrupBlackRaspberry:
+      amount: 5
+    DrinkSyrupSimple:
+      amount: 1
+  products:
+    DrinkSyrupBlueRaspberry: 5
+
+- type: reaction
+  id: SyrupBerry2
+  reactants:
+    DrinkSyrupBlueRaspberry:
+      amount: 5
+    DrinkSyrupSimple:
+      amount: 1
+  products:
+    DrinkSyrupBerry: 5

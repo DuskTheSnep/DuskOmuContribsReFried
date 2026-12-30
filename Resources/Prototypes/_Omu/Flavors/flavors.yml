@@ -25,7 +25,96 @@
   flavorType: Complex
   description: flavor-complex-green-tea
 
-# New
+- type: flavor
+  id: grenadine
+  flavorType: Complex
+  description: flavor-complex-grenadine
+
+# New - Syrups
+
+- type: flavor
+  id: mint
+  flavorType: Complex
+  description: flavor-complex-mint
+
+- type: flavor
+  id: caramel
+  flavorType: Complex
+  description: flavor-complex-caramel
+
+- type: flavor
+  id: vanilla
+  flavorType: Complex
+  description: flavor-complex-vanilla
+
+- type: flavor
+  id: pumpkin-spice
+  flavorType: Complex
+  description: flavor-complex-pumpkin-spice
+
+- type: flavor
+  id: berry
+  flavorType: Complex
+  description: flavor-complex-berry
+
+- type: flavor
+  id: strawberry
+  flavorType: Complex
+  description: flavor-complex-strawberry
+
+- type: flavor
+  id: blueberry
+  flavorType: Complex
+  description: flavor-complex-blueberry
+
+- type: flavor
+  id: raspberry
+  flavorType: Complex
+  description: flavor-complex-raspberry
+
+- type: flavor
+  id: black-raspberry
+  flavorType: Complex
+  description: flavor-complex-black-raspberry
+
+- type: flavor
+  id: blue-raspberry
+  flavorType: Complex
+  description: flavor-complex-blue-raspberry
+
+- type: flavor
+  id: glowberry
+  flavorType: Complex
+  description: flavor-complex-glowberry
+
+- type: flavor
+  id: dirt-berry
+  flavorType: Complex
+  description: flavor-complex-dirt-berry
+
+- type: flavor
+  id: ylpha-berry
+  flavorType: Complex
+  description: flavor-complex-ylpha-berry
+
+# New - Misc
+
+- type: flavor
+  id: poison-berry
+  flavorType: Complex
+  description: flavor-complex-poison-berry
+
+- type: flavor
+  id: caramel-sugar
+  flavorType: Complex
+  description: flavor-complex-caramel-sugar
+
+- type: flavor
+  id: caramel-sauce
+  flavorType: Complex
+  description: flavor-complex-caramel-sauce
+
+# New - Drinks
 
 - type: flavor
   id: steamed-milk

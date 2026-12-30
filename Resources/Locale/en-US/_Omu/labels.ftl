@@ -1,0 +1,15 @@
+pump-label-simple = Simple
+pump-label-mint = Mint
+pump-label-chocolate = Chocolate
+pump-label-caramel = Caramel
+pump-label-vanilla = Vanilla
+pump-label-pumpkin-spice = Pumpkin Spice
+pump-label-berry = Berry
+pump-label-strawberry = Strawberry
+pump-label-blueberry = Blueberry
+pump-label-raspberry = Raspberry
+pump-label-black-raspberry = Black Raspberry
+pump-label-blue-raspberry = Blue raspberry
+pump-label-glowberry = Glowberry
+pump-label-dirt-berry = Dirt Berry
+pump-label-ylpha-berry = Ylpha Berry

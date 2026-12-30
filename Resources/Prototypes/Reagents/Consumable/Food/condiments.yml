@@ -170,7 +170,7 @@
 
 - type: reagent
   id: Syrup
-  name: reagent-name-syrup
+  name: reagent-name-syrup-omu # Omustation
   group: Foods
   desc: reagent-desc-syrup
   flavor: sweet
