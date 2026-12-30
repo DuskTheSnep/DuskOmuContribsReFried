@@ -3,6 +3,7 @@ flavor-complex-tea-omu = like tart black tea
 flavor-complex-green-tea = like light, refreshing tea
 flavor-complex-caffe-latte = like bitter foamy cream
 flavor-complex-soy-latte = like creamy coffee
+flavor-complex-rewriter = like soda and coffee
 
 
 flavor-complex-steamed-milk = like hot creamy milk

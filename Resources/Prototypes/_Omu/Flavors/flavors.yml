@@ -11,6 +11,11 @@
   description: flavor-complex-soy-latte
 
 - type: flavor
+  id: rewriter
+  flavorType: Complex
+  description: flavor-complex-rewriter
+
+- type: flavor
   id: tea-omu
   flavorType: Complex
   description: flavor-complex-tea-omu
