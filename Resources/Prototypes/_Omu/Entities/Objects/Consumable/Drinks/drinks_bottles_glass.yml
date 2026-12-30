@@ -1,8 +1,10 @@
+# Carafes/Pitchers
+
 - type: entity
   name: carafe # izzwu held me at gunpoint to change it from "Pitcher"
   parent: [SolutionNormal, BaseBeaker]
   description: Everyone's best friend in the morning. Basically a pitcher, but the name sounds fancier.
-  id: DrinkCarafeEmpty
+  id: DrinkCarafe
   components:
   - type: Sprite
     sprite: _Omu/Objects/Consumable/Drinks/pitcher.rsi
@@ -27,7 +29,7 @@
     price: 20
 
 - type: entity
-  parent: DrinkCarafeEmpty
+  parent: DrinkCarafe
   id: DrinkCarafeCoffee
   suffix: Coffee
   components:
@@ -36,3 +38,49 @@
       reagents:
       - ReagentId: Coffee
         Quantity: 120
+
+# Syrup Dispensers
+
+- type: entity
+  name: syrup pump
+  parent: [SolutionInjector, SolutionSmall, BaseBeaker]
+  description: Everyone's best friend in the morning. Basically a pitcher, but the name sounds fancier.
+  id: DrinkSyrupBottle
+  components:
+  - type: Sprite
+    sprite: _Omu/Objects/Consumable/Drinks/syrupdispenser.rsi
+    layers:
+    - state: syrup
+    - state: syrup1
+      map: ["enum.SolutionContainerLayers.Fill"]
+      visible: false
+    - state: syrup_label
+    - state: syrup_lid
+  - type: Item
+    size: Normal
+    #sprite: _Omu/Objects/Consumable/Drinks/syrupdispenser.rsi
+  - type: Appearance
+  - type: SolutionContainerVisuals
+    maxFillLevels: 5
+    fillBaseName: syrup
+    inHandsMaxFillLevels: 0
+    inHandsFillBaseName: -fill-
+  - type: PhysicalComposition
+    materialComposition:
+      Glass: 50
+  - type: StaticPrice
+    price: 10
+  - type: Injector
+    ignoreMobs: true
+    ignoreClosed: false
+    activeModeProtoId: DropperDrawMode
+    allowedModes:
+    - DropperDrawMode
+    - DropperInjectMode
+  - type: ExaminableSolution
+    solution: dropper
+    exactVolume: true
+  - type: UserInterface
+    interfaces:
+      enum.TransferAmountUiKey.Key:
+        type: TransferAmountBoundUserInterface
