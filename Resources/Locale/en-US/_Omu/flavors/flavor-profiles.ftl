@@ -31,6 +31,11 @@ flavor-complex-macchiato = like very bitter milk foam
 flavor-complex-cappuccino = like bitter milk foam
 flavor-complex-americano = like delicious coffee
 flavor-complex-flat-white = like slightly bitter cream
+flavor-complex-freddo-espresso = like cold and bitter coffee
+flavor-complex-freddo-cappuccino = like cold and bitter milk foam
+flavor-complex-ration-coffee = like weak, watered-down coffee
+flavor-complex-martian-special = like bitter coffee, pungent black pepper, and just a hint of shaky politics
+flavor-complex-sromshine = like bitter citrus
 
 flavor-complex-latte-caramel = like bitter caramel cream
 flavor-complex-latte-mocha = like bitter chocolate cream

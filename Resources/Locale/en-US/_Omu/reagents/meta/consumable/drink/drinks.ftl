@@ -22,6 +22,16 @@ reagent-name-americano = caffe americano
 reagent-desc-americano = A lighter coffee made by pouring espresso into hot water.
 reagent-name-flat-white = flat white
 reagent-desc-flat-white = A nice, strong, and refreshing beverage to enjoy while reading.
+reagent-name-freddo-espresso = freddo espresso
+reagent-desc-freddo-espresso = Espresso with crushed ice, poured over ice, for twice the ice. Nice!
+reagent-name-freddo-cappuccino = freddo cappuccino
+reagent-desc-freddo-cappuccino = Espresso with steamed milk foam, on ice.
+reagent-name-ration-coffee = ration coffee
+reagent-desc-ration-coffee = Watered-down coffee. One cup now becomes four!
+reagent-name-martian-special = martian special
+reagent-desc-martian-special = Black coffee, heavily peppered. Are you sure you should be drinking this?
+reagent-name-sromshine = sromshine
+reagent-desc-sromshine = The best part of waking up.
 
 reagent-name-latte-caramel = caramel latte
 reagent-desc-latte-caramel = A latte with caramel flavoring syrup added.

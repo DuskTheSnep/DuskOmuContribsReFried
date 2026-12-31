@@ -137,6 +137,31 @@
   description: flavor-complex-flat-white
 
 - type: flavor
+  id: freddo-espresso
+  flavorType: Complex
+  description: flavor-complex-freddo-espresso
+
+- type: flavor
+  id: freddo-cappuccino
+  flavorType: Complex
+  description: flavor-complex-freddo-cappuccino
+
+- type: flavor
+  id: ration-coffee
+  flavorType: Complex
+  description: flavor-complex-ration-coffee
+
+- type: flavor
+  id: martian-special
+  flavorType: Complex
+  description: flavor-complex-martian-special
+
+- type: flavor
+  id: sromshine
+  flavorType: Complex
+  description: flavor-complex-sromshine
+
+- type: flavor
   id: latte-caramel
   flavorType: Complex
   description: flavor-complex-latte-caramel

@@ -97,6 +97,95 @@
   metamorphicFillBaseName: fill-
 
 - type: reagent
+  id: FreddoEspresso
+  name: reagent-name-freddo-espresso
+  parent: BaseCoffee
+  desc: reagent-desc-freddo-espresso
+  physicalDesc: reagent-physical-desc-aromatic
+  flavor: freddo-espresso
+  color: "#45320E"
+  metabolisms:
+    Digestion:
+      metabolites:
+        Caffeine: 0.5
+        Theobromine: 0.15
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+
+- type: reagent
+  id: FreddoCappuccino
+  name: reagent-name-freddo-cappuccino
+  parent: BaseCoffee
+  desc: reagent-desc-freddo-cappuccino
+  physicalDesc: reagent-physical-desc-milky
+  flavor: freddo-cappuccino
+  color: "#BA997B"
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+
+- type: reagent
+  id: RationCoffee
+  name: reagent-name-ration-coffee
+  parent: BaseCoffee
+  desc: reagent-desc-ration-coffee
+  physicalDesc: reagent-physical-desc-thin
+  flavor: ration-coffee
+  color: "#6A5D38"
+  metabolisms: # It's watered down
+    Digestion:
+      metabolites:
+        Caffeine: 0.2
+        Theobromine: 0.06
+      effects:
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 2.5
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+
+- type: reagent
+  id: MartianSpecial
+  name: reagent-name-martian-special
+  parent: BaseCoffee
+  desc: reagent-desc-martian-special
+  physicalDesc: reagent-physical-desc-pungent
+  flavor: martian-special
+  color: "#5B3C00"
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+
+- type: reagent
+  id: Sromshine
+  name: reagent-name-sromshine
+  parent: BaseCoffee
+  desc: reagent-desc-sromshine
+  physicalDesc: reagent-physical-desc-citric
+  flavor: sromshine
+  color: "#A14702"
+  metabolisms:
+    Digestion:
+      metabolites:
+        Caffeine: 0.5
+        Theobromine: 0.15
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon_orange
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+
+- type: reagent
   id: LatteCaramel
   name: reagent-name-latte-caramel
   parent: BaseCoffee

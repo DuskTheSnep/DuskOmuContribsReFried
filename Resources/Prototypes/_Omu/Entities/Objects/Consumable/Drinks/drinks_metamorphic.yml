@@ -122,6 +122,111 @@
 
 - type: entity
   parent: DrinkGlass
+  id: DrinkFreddoEspresso
+  suffix: freddo espresso
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: FreddoEspresso
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkFreddoCappuccino
+  suffix: freddo cappuccino
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: FreddoCappuccino
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkRationCoffee
+  suffix: ration coffee
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: RationCoffee
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkMartianSpecial
+  suffix: martian special
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: MartianSpecial
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkSromshine
+  suffix: sromshine
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Sromshine
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
   id: DrinkLatteCaramel
   suffix: caramel latte
   components:
