@@ -1412,8 +1412,8 @@
   components:
   - type: VendingMachine
     pack: GoodCleanFunInventory
-  - type: VendingMachineEject
-    ejectDelay: 1.8
+  #- type: VendingMachineEject # Omustation - why was this even here
+  #  ejectDelay: 1.8
   - type: VendingMachineVisuals
     ejectState: eject-unshaded
   - type: DatasetVocalizer
