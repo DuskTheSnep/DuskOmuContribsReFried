@@ -5,7 +5,7 @@
         "y": 32
     },
     "license": "CC-BY-SA-3.0",
-    "copyright": "Taken from Aurorastation at commit https://github.com/Aurorastation/Aurora.3/commit/4815bba8fb9d49a8a8f63ff4950fcb50799534c2. Fill levels by DuskTheSnep",
+    "copyright": "Taken from Aurorastation at commit https://github.com/Aurorastation/Aurora.3/commit/4815bba8fb9d49a8a8f63ff4950fcb50799534c2. Inhands taken from Baystation12 at commit https://github.com/Baystation12/Baystation12/commit/5a6b872c021f0e9c45b76d0a7a2b1e7d2ad583f6. Reshade and Fill levels by DuskTheSnep.",
     "states": [
         {
             "name": "icon"

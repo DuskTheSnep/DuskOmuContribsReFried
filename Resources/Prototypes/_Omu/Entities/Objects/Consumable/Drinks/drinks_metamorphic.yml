@@ -119,3 +119,87 @@
   - type: Icon
     sprite: _Omu/Objects/Consumable/Drinks/mug.rsi
     state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkLatteCaramel
+  suffix: caramel latte
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/lattecaramel.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: LatteCaramel
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/lattecaramel.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkLatteMocha
+  suffix: mocha latte
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/lattemocha.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: LatteMocha
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/lattemocha.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkLatteVanilla
+  suffix: vanilla latte
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/lattevanilla.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: LatteVanilla
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/lattevanilla.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkLattePumpkin
+  suffix: pumpkin spice latte
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/lattepumpkin.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: LattePumpkin
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/lattepumpkin.rsi
+    state: icon

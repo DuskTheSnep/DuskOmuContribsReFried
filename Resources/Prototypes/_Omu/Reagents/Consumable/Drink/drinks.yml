@@ -103,9 +103,54 @@
   desc: reagent-desc-latte-caramel
   physicalDesc: reagent-physical-desc-sweet
   flavor: latte-caramel
-  color: "#D8AC63"
+  color: "#C67E34"
   metamorphicSprite:
     sprite: _Omu/Objects/Consumable/Drinks/lattecaramel.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+
+- type: reagent
+  id: LatteMocha
+  name: reagent-name-latte-mocha
+  parent: BaseCoffee
+  desc: reagent-desc-latte-mocha
+  physicalDesc: reagent-physical-desc-sweet
+  flavor: latte-mocha
+  color: "#856043"
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/lattemocha.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+
+- type: reagent
+  id: LatteVanilla
+  name: reagent-name-latte-vanilla
+  parent: BaseCoffee
+  desc: reagent-desc-latte-vanilla
+  physicalDesc: reagent-physical-desc-sweet
+  flavor: latte-vanilla
+  color: "#EDD5BB"
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/lattevanilla.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+
+- type: reagent
+  id: LattePumpkin
+  name: reagent-name-latte-pumpkin
+  parent: BaseCoffee
+  desc: reagent-desc-latte-pumpkin
+  physicalDesc: reagent-physical-desc-seasonal
+  flavor: latte-pumpkin
+  color: "#FFBFA5"
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/lattepumpkin.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 3
   metamorphicFillBaseName: fill-

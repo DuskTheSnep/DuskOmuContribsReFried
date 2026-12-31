@@ -22,3 +22,12 @@ reagent-name-americano = caffe americano
 reagent-desc-americano = A lighter coffee made by pouring espresso into hot water.
 reagent-name-flat-white = flat white
 reagent-desc-flat-white = A nice, strong, and refreshing beverage to enjoy while reading.
+
+reagent-name-latte-caramel = caramel latte
+reagent-desc-latte-caramel = A latte with caramel flavoring syrup added.
+reagent-name-latte-mocha = mocha latte
+reagent-desc-latte-mocha = A latte with chocolate flavoring syrup added.
+reagent-name-latte-vanilla = vanilla latte
+reagent-desc-latte-vanilla = A latte with vanilla flavoring syrup added.
+reagent-name-latte-pumpkin = pumpkin spice latte
+reagent-desc-latte-pumpkin = A latte with pumpkin spice flavoring syrup added. Favored in autumn by all except the baristas.

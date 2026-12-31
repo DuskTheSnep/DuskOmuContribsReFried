@@ -46,3 +46,43 @@
       amount: 1
   products:
     FlatWhite: 2
+
+- type: reaction
+  id: LatteCaramel
+  reactants:
+    CafeLatte:
+      amount: 4
+    DrinkSyrupCaramel:
+      amount: 1
+  products:
+    LatteCaramel: 5
+
+- type: reaction
+  id: LatteMocha
+  reactants:
+    CafeLatte:
+      amount: 4
+    DrinkSyrupChocolate:
+      amount: 1
+  products:
+    LatteMocha: 5
+
+- type: reaction
+  id: LatteVanilla
+  reactants:
+    CafeLatte:
+      amount: 4
+    DrinkSyrupVanilla:
+      amount: 1
+  products:
+    LatteVanilla: 5
+
+- type: reaction
+  id: LattePumpkin
+  reactants:
+    CafeLatte:
+      amount: 4
+    DrinkSyrupPumpkin:
+      amount: 1
+  products:
+    LattePumpkin: 5

@@ -135,3 +135,23 @@
   id: flat-white
   flavorType: Complex
   description: flavor-complex-flat-white
+
+- type: flavor
+  id: latte-caramel
+  flavorType: Complex
+  description: flavor-complex-latte-caramel
+
+- type: flavor
+  id: latte-mocha
+  flavorType: Complex
+  description: flavor-complex-latte-mocha
+
+- type: flavor
+  id: latte-vanilla
+  flavorType: Complex
+  description: flavor-complex-latte-vanilla
+
+- type: flavor
+  id: latte-pumpkin
+  flavorType: Complex
+  description: flavor-complex-latte-pumpkin
