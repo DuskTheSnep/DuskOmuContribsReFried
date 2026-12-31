@@ -1,3 +1,12 @@
+flavor-complex-grenadine = like 100% pure pomegranate
+flavor-complex-white-gilgamesh-omu = like desperation and lactate
+flavor-complex-tea-omu = like tart black tea
+flavor-complex-green-tea = like light, refreshing tea
+flavor-complex-caffe-latte = like bitter foamy cream
+flavor-complex-soy-latte = like creamy coffee
+flavor-complex-rewriter = like soda and coffee
+
+
 flavor-complex-mint = like mint
 flavor-complex-caramel = like caramel
 flavor-complex-vanilla = like vanilla
@@ -15,15 +24,6 @@ flavor-complex-poison-berry = vaguely sweet
 flavor-complex-caramel-sugar = like toasty sweetness
 flavor-complex-caramel-sauce = like toasty sweet cream
 
-flavor-complex-grenadine = like 100% pure pomegranate
-flavor-complex-white-gilgamesh-omu = like desperation and lactate
-flavor-complex-tea-omu = like tart black tea
-flavor-complex-green-tea = like light, refreshing tea
-flavor-complex-caffe-latte = like bitter foamy cream
-flavor-complex-soy-latte = like creamy coffee
-flavor-complex-rewriter = like soda and coffee
-
-
 flavor-complex-steamed-milk = like hot creamy milk
 
 flavor-complex-espresso = like bitter coffee
@@ -36,6 +36,7 @@ flavor-complex-freddo-cappuccino = like cold and bitter milk foam
 flavor-complex-ration-coffee = like weak, watered-down coffee
 flavor-complex-martian-special = like bitter coffee, pungent black pepper, and just a hint of shaky politics
 flavor-complex-sromshine = like bitter citrus
+flavor-complex-frappe-pumpkin = like autumn bliss and coffee
 
 flavor-complex-latte-caramel = like bitter caramel cream
 flavor-complex-latte-mocha = like bitter chocolate cream

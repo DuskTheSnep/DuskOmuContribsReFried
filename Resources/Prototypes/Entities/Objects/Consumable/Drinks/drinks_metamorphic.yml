@@ -899,7 +899,7 @@
 - type: entity
   parent: DrinkGlass
   id: DrinkIcedCoffeeGlass
-  suffix: iced coffee
+  suffix: frappe # Omustation
   components:
   - type: Solution
     solution:
@@ -907,7 +907,7 @@
         - ReagentId: IcedCoffee
           Quantity: 30
   - type: Icon
-    sprite: Objects/Consumable/Drinks/icedcoffeeglass.rsi
+    sprite: _Omu/Objects/Consumable/Drinks/frappe.rsi # Omustation
     state: icon
 
 - type: entity

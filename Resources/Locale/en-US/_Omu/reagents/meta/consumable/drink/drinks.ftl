@@ -32,6 +32,10 @@ reagent-name-martian-special = martian special
 reagent-desc-martian-special = Black coffee, heavily peppered. Are you sure you should be drinking this?
 reagent-name-sromshine = sromshine
 reagent-desc-sromshine = The best part of waking up.
+reagent-name-frappe = frappe
+reagent-desc-frappe = Coffee and ice, refreshing and cool.
+reagent-name-frappe-pumpkin = pumpkin spice frappe
+reagent-desc-frappe-pumpkin = A seasonal treat popular around the autumn times.
 
 reagent-name-latte-caramel = caramel latte
 reagent-desc-latte-caramel = A latte with caramel flavoring syrup added.

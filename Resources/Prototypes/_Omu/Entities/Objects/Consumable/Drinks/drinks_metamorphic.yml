@@ -227,6 +227,20 @@
 
 - type: entity
   parent: DrinkGlass
+  id: DrinkFrappePumpkin
+  suffix: pumpkin spice frappe
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: FrappePumpkin
+        Quantity: 30
+  - type: Icon
+    sprite: _Omu/Objects/Consumable/Drinks/frappepumpkin.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
   id: DrinkLatteCaramel
   suffix: caramel latte
   components:

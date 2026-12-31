@@ -608,7 +608,7 @@
     Ice:
       amount: 1
   products:
-    IcedCoffee: 3
+    IcedCoffee: 3 # Omustation, Barista larp
 
 - type: reaction
   id: IcedGreenTea

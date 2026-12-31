@@ -186,6 +186,21 @@
   metamorphicFillBaseName: fill-
 
 - type: reagent
+  id: FrappePumpkin
+  name: reagent-name-frappe-pumpkin
+  parent: BaseCoffee
+  desc: reagent-desc-frappe-pumpkin
+  physicalDesc: reagent-physical-desc-seasonal
+  flavor: frappe-pumpkin
+  color: "#9C6B19"
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/frappepumpkin.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
+
+- type: reagent
   id: LatteCaramel
   name: reagent-name-latte-caramel
   parent: BaseCoffee

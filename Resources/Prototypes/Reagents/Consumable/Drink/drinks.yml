@@ -153,16 +153,18 @@
 
 - type: reagent
   id: IcedCoffee
-  name: reagent-name-iced-coffee
-  parent: BaseCoffee # Omustation
-  desc: reagent-desc-iced-coffee
-  physicalDesc: reagent-physical-desc-aromatic
-  flavor: coffee
-  color: "#102838"
+  # Omustation start - Barista larp
+  name: reagent-name-frappe
+  parent: BaseCoffee
+  desc: reagent-desc-frappe
+  physicalDesc: reagent-physical-desc-frosty
+  flavor: coffee # Except this
+  color: "#1F120B"
   metamorphicSprite:
-    sprite: Objects/Consumable/Drinks/icedcoffeeglass.rsi
+    sprite: _Omu/Objects/Consumable/Drinks/frappe.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 5
+  # Omustation end
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
   # Omustation start - Replaced by BaseCoffee

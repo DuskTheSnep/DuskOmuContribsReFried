@@ -48,6 +48,66 @@
     FlatWhite: 2
 
 - type: reaction
+  id: FreddoEspresso
+  reactants:
+    Espresso:
+      amount: 1
+    Ice:
+      amount: 1
+  products:
+    FreddoEspresso: 2
+
+- type: reaction
+  id: FreddoCappuccino
+  reactants:
+    Cappuccino:
+      amount: 1
+    Ice:
+      amount: 1
+  products:
+    FreddoCappuccino: 2
+
+- type: reaction
+  id: RationCoffee
+  reactants:
+    Coffee:
+      amount: 2
+    Water:
+      amount: 1
+  products:
+    RationCoffee: 3
+
+- type: reaction
+  id: MartianSpecial
+  reactants:
+    Coffee:
+      amount: 4
+    Blackpepper:
+      amount: 1
+  products:
+    FlatWhite: 5
+
+- type: reaction
+  id: Sromshine
+  reactants:
+    Coffee:
+      amount: 2
+    JuiceOrange:
+      amount: 1
+  products:
+    Sromshine: 3
+
+- type: reaction
+  id: FrappePumpkin
+  reactants:
+    IcedCoffee:
+      amount: 4
+    DrinkSyrupPumpkin:
+      amount: 1
+  products:
+    FrappePumpkin: 5
+
+- type: reaction
   id: LatteCaramel
   reactants:
     CafeLatte:

@@ -162,6 +162,11 @@
   description: flavor-complex-sromshine
 
 - type: flavor
+  id: frappe-pumpkin
+  flavorType: Complex
+  description: flavor-complex-frappe-pumpkin
+
+- type: flavor
   id: latte-caramel
   flavorType: Complex
   description: flavor-complex-latte-caramel
