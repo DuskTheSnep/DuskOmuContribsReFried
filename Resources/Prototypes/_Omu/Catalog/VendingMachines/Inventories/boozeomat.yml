@@ -1,0 +1,107 @@
+- type: vendingMachineInventory
+  id: BoozeOMatInventoryOmu
+  startingInventory:
+    # Drink Containers
+    DrinkGlass: 20
+    DrinkShotGlass: 10
+    DrinkGlassCoupeShaped: 10
+    CupTakeaway: 15
+    DrinkVacuumFlask: 5
+    DrinkFlaskBar: 5
+    DrinkShaker: 5
+    DrinkJigger: 5
+    BarSpoon: 3
+    DrinkCarafe: 2
+    DrinkSyrupBottle: 5
+    CustomDrinkJug: 4 # 2 Extra to account for new drinks.
+
+    # Alcohols
+    DrinkAbsintheBottleFull: 2
+    DrinkAleBottleFull: 4
+    ## APPLEJACK 5
+    ## BITTERS 6
+    DrinkBlueCuracaoBottleFull: 2
+    ## BOUKHA 2
+    ## BRANDY 4
+    ## CHARTRUESE GREEN 5
+    ## CHARTRUESE YELLOW 5
+    DrinkChampagneBottleFull: 3
+    ## CINNAMON SCHNAPPS 2 ((fireball but like copyright yknow))
+    DrinkCoffeeLiqueurBottleFull: 5
+    DrinkCognacBottleFull: 5
+    ## CREME DE VIOLETTE 4 ((creme yvette but like copyright yknow))
+    ## CREMEWHITE 4
+    ## DYN BEER 3
+    ## FERNET 1
+    DrinkGildlagerBottleFull: 1
+    DrinkGinBottleFull: 5
+    ## HOOCH 1
+    ## KVASS 1
+    ## LIMONCELLO 2
+    ## MAKGEOLLI 2
+    DrinkMelonLiquorBottleFull: 1
+    ## MESSA MEAD 2
+    ## NEMIIK 1
+    ## OGOGORO 2
+    DrinkPatronBottleFull: 1
+    ## PRINCE PALLAV 5
+    ## PULQUE 5
+    ## REDSTAFF 2
+    DrinkRumBottleFull: 1
+    ## SAINT JACQUES 1
+    DrinkSakeBottleFull: 2
+    ## SCOTCH 4 ((drambuie but like copyright yknow))
+    ## SOJU 2
+    ## STOUT 4 ((guinness but like copyright yknow))
+    ## SUGARTREE LIQUOR 2
+    ## TARASUN 1
+    DrinkTequilaBottleFull: 1
+    ## TRIPLE SEC 5
+    ## TWENTY TWO SEVENTY FIVE 1
+    DrinkVermouthBottleFull: 5
+    ## VICTORY GIN 2
+    DrinkVodkaBottleFull: 5
+    ## VODKA (MUSHROOM) 1
+    DrinkWhiskeyBottleFull: 5
+
+    # Wines
+    ## ALGAE 1
+    ## ASSUNZIONE 1
+    ## DOMINIAN
+    DrinkWineBottleFull: 5 # red wine
+    ## SAREZHI 1
+    ## VALOKKI 1
+    ## WHITE WINE 5
+    ## YLPHA 2
+
+    # Cans
+    DrinkBeerCan: 5
+    ## LIGHT BEER 3
+    DrinkWineCan: 5
+    DrinkEnergyDrinkCan: 8
+    DrinkSodaWaterCan: 8
+    DrinkSolDryCan: 8
+    DrinkTonicWaterCan: 8
+
+    # Non-Alcoholic
+    DrinkColaBottleFull: 4 # Comet Cola
+    DrinkSpaceMountainWindBottleFull: 3 # Stellar Jolt
+    DrinkSpaceUpBottleFull: 3 # Vacuum Fizz
+    DrinkMilkCarton: 2
+    DrinkCreamCarton: 5
+    ## DYN JUICE CARTON 2
+    DrinkJuiceLimeCarton: 4
+    DrinkJuiceLemonCarton: 4
+    DrinkJuiceOrangeCarton: 4
+    DrinkJuicePineappleCarton: 4
+    DrinkJuiceTomatoCarton: 2
+    DrinkCoconutWaterCarton: 3
+    DrinkGrenadineBottleFull: 2
+    FoodCondimentSyrupMint: 5
+    DrinkIceBucket: 2
+  contrabandInventory:
+    ChemistryBottleEthanol: 3
+    DrinkTeapot: 1
+    DrinkBottleOfNothingFull: 1
+    DrinkPoisonWinebottleFull: 2
+
