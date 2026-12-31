@@ -89,13 +89,13 @@
     DrinkSpaceUpBottleFull: 3 # Vacuum Fizz
     DrinkMilkCarton: 2
     DrinkCreamCarton: 5
+    DrinkCoconutWaterCarton: 3
     ## DYN JUICE CARTON 2
     DrinkJuiceLimeCarton: 4
     DrinkJuiceLemonCarton: 4
     DrinkJuiceOrangeCarton: 4
     DrinkJuicePineappleCarton: 4
     DrinkJuiceTomatoCarton: 2
-    DrinkCoconutWaterCarton: 3
     DrinkGrenadineBottleFull: 2
     FoodCondimentSyrupMint: 5
     DrinkIceBucket: 2
