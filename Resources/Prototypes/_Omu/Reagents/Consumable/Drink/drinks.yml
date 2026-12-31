@@ -95,3 +95,18 @@
     state: icon_empty
   metamorphicMaxFillLevels: 3
   metamorphicFillBaseName: fill-
+
+- type: reagent
+  id: LatteCaramel
+  name: reagent-name-latte-caramel
+  parent: BaseCoffee
+  desc: reagent-desc-latte-caramel
+  physicalDesc: reagent-physical-desc-sweet
+  flavor: latte-caramel
+  color: "#D8AC63"
+  metamorphicSprite:
+    sprite: _Omu/Objects/Consumable/Drinks/lattecaramel.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
