@@ -1,7 +1,69 @@
+# Takeout Cup
+
+- type: entity
+  abstract: true
+  parent: [ DrinkBaseMaterialPlastic, DrinkBase, DrinkBaseOpenable, DrinkBaseEmptyTrash, DrinkVisualsAllWrite ]
+  id: BaseCupTakeaway
+  components:
+  - type: Item
+    size: Tiny
+  - type: Openable
+    sound:
+      collection: flaskOpenSounds
+    closeable: true
+    closeSound:
+      collection: flaskCloseSounds
+  - type: FitsInDispenser
+    solution: drink
+  - type: ExaminableSolution
+  - type: DamageOnLand
+    ignoreResistances: true
+    damage:
+      types:
+        Blunt: 3
+  - type: Appearance
+
+- type: entity
+  parent: [SolutionToolSmall, BaseCupTakeaway ]
+  id: CupTakeaway
+  name: takeaway cup
+  description: A takeaway cup. Sports a cardboard sleeve both to protect the hands, and to write on.
+  components:
+  - type: Item
+    sprite: _Omu/Objects/Consumable/Drinks/takeaway.rsi
+  - type: Sprite
+    sprite: _Omu/Objects/Consumable/Drinks/takeaway.rsi
+  - type: SolutionContainerVisuals
+    maxFillLevels: 2
+    inHandsMaxFillLevels: 0
+  - type: SolutionTransfer
+    maxTransferAmount: 30
+  - type: StaticPrice
+    price: 20
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 5
+  - type: Paper
+  - type: ActivatableUI
+    key: enum.PaperUiKey.Key
+    requiresComplex: false
+    verbOnly: true
+  - type: UserInterface
+    interfaces:
+      enum.PaperUiKey.Key:
+        type: PaperBoundUserInterface
+  #- type: FaxableObject # TODO uncomment this when we get an equivalent to FaxSlip. this needs to be teleported, not copied, and retain its reagents in the process
+  #    insertingState: inserting_cup
+  - type: PaperVisualizer
+  - type: PaperVisuals
+  - type: StationAiWhitelist
+
 # Plastic Cups
 
 - type: entity
-  abstract: false
+  abstract: true
   parent: [ DrinkBaseMaterialPlastic, DrinkBaseCup ]
   id: DrinkBaseCupVending
   name: cup

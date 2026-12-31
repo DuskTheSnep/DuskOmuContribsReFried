@@ -1,0 +1,106 @@
+{
+    "version": 1,
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Taken from /tg/station at commit https://github.com/tgstation/tgstation/commit/f45e58cf0eebd93a68bc4fd532d6a6e3a3283711. Inhands, Stamps, and Words by DuskTheSnep",
+    "states": [
+        {
+            "name": "icon"
+        },
+		{
+            "name": "icon_back"
+        },
+		{
+            "name": "icon_empty"
+        },
+		{
+            "name": "icon_open"
+        },
+		{
+            "name": "fill-1"
+        },
+		{
+            "name": "fill-2"
+        },
+        {
+            "name": "inhand-left",
+            "directions": 4
+        },
+        {
+            "name": "inhand-right",
+            "directions": 4
+        },
+		{
+            "name": "cup_words"
+        },
+        {
+            "name": "paper_stamp-cap"
+        },
+        {
+            "name": "paper_stamp-ce"
+        },
+        {
+            "name": "paper_stamp-centcom"
+        },
+        {
+            "name": "paper_stamp-chaplain"
+        },
+        {
+            "name": "paper_stamp-lawyer"
+        },
+        {
+            "name": "paper_stamp-clown"
+        },
+        {
+            "name": "paper_stamp-cmo"
+        },
+        {
+            "name": "paper_stamp-deny"
+        },
+        {
+            "name": "paper_stamp-detective"
+        },
+        {
+            "name": "paper_stamp-hop"
+        },
+        {
+            "name": "paper_stamp-hos"
+        },
+        {
+            "name": "paper_stamp-ok"
+        },
+        {
+            "name": "paper_stamp-mime"
+        },
+        {
+            "name": "paper_stamp-qm"
+        },
+        {
+            "name": "paper_stamp-rd"
+        },
+        {
+            "name": "paper_stamp-syndicate"
+        },
+        {
+            "name": "paper_stamp-trader"
+        },
+        {
+            "name": "paper_stamp-warden"
+        },
+        {
+            "name": "paper_stamp-generic"
+        },
+        {
+            "name": "paper_stamp-greytide"
+        },
+        {
+            "name": "paper_stamp-psychologist"
+        },
+        {
+            "name": "paper_stamp-wizard"
+        }
+    ]
+}

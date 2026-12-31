@@ -1,0 +1,29 @@
+# Visualizer for an openable, writable entity with fill levels. Why would you ever use this?
+- type: entity
+  abstract: true
+  parent: [DrinkVisualsOpenable, DrinkVisualsFill]
+  id: DrinkVisualsAllWrite
+  components:
+  - type: GenericVisualizer
+    visuals:
+      enum.OpenableVisuals.Opened:
+        enum.OpenableVisuals.Layer:
+          True: {state: "icon_open"} # lid off
+          False: {state: "icon_empty"} # lid on
+  - type: Sprite
+    layers:
+    - state: icon_back
+    - state: fill-1
+      map: ["enum.SolutionContainerLayers.Fill"]
+      visible: false
+    - state: icon_empty
+      map: ["enum.OpenableVisuals.Layer"]
+    - state: cup_words
+      map: [ "enum.PaperVisualLayers.Writing" ]
+      visible: false
+    - state: paper_stamp-generic
+      map: [ "enum.PaperVisualLayers.Stamp" ]
+      visible: false
+  - type: ExaminableSolution
+    examinableWhileClosed: false
+    heldOnly: false
