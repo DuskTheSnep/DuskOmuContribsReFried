@@ -45,3 +45,5 @@ reagent-name-latte-vanilla = vanilla latte
 reagent-desc-latte-vanilla = A latte with vanilla flavoring syrup added.
 reagent-name-latte-pumpkin = pumpkin spice latte
 reagent-desc-latte-pumpkin = A latte with pumpkin spice flavoring syrup added. Favored in autumn by all except the baristas.
+
+reagent-desc-champagne-omu = A classy sparkling wine, usually found in meeting rooms and basements.

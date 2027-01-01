@@ -81,12 +81,12 @@
   parent: [DrinkVisualsAllFilled, DrinkBottleGlassBase]
   id: DrinkBottleAbsinthe
   name: Jailbreaker Verte
-  description: One sip of this and you just know you're gonna have a good time.
+  description: One sip of this and you just know you're gonna have a good time. Particularly artistic Cythereans drink this Silverport product to get inspired. # Omustation
   components:
   - type: Label
     localizedLabel: reagent-name-absinthe
   - type: Sprite
-    sprite: Objects/Consumable/Drinks/absinthebottle.rsi
+    sprite: _Omu/Objects/Consumable/Drinks/Bottles/absinthe.rsi # Omustation
 
 - type: entity
   parent: DrinkBottleAbsinthe
@@ -102,20 +102,22 @@
 - type: entity
   parent: [DrinkVisualsAllFilled, DrinkBottleGlassBase]
   id: DrinkBottleAlcoClear
-  name: Miss Blue Curaçao
-  description: A fruity, exceptionally azure drink. Does not allow the imbiber to use the fifth magic.
+  name: Xuaousha Curaçao # Omustation
+  description: A fruity, exceptionally azure drink. Does not allow the imbiber to use the fifth magic. Thanks to weird Skrellian genetic experiments, oranges used for this are, in fact, really blue. # Omustation
   components:
   - type: Label
     localizedLabel: reagent-name-blue-curacao
   - type: Sprite
-    sprite: Objects/Consumable/Drinks/alco-bottle.rsi
-    layers:
-    - state: icon_empty
-      map: ["enum.OpenableVisuals.Layer"]
-    - state: fill-6
-      map: ["enum.SolutionContainerLayers.Fill"]
-  - type: SolutionContainerVisuals
-    maxFillLevels: 6
+  # Omustation start
+    sprite: _Omu/Objects/Consumable/Drinks/Bottles/curacao.rsi
+  #  layers:
+  #  - state: icon_empty
+  #    map: ["enum.OpenableVisuals.Layer"]
+  #  - state: fill-6
+  #    map: ["enum.SolutionContainerLayers.Fill"]
+  #- type: SolutionContainerVisuals
+  #  maxFillLevels: 6
+  # Omustation end
 
 - type: entity
   parent: DrinkBottleAlcoClear
@@ -147,8 +149,8 @@
 - type: entity
   parent: [DrinkVisualsOpenable, DrinkBottleGlassBaseFull]
   id: DrinkChampagneBottleFull
-  name: champagne bottle
-  description: Only people devoid of imagination can't find an excuse for champagne.
+  name: Silverport's Bubbliest champagne # Omustation
+  description: A rather fancy bottle of champagne, fit for collecting and storing in a cellar for decades. This champagne is an absolute mainstay on Venus, used everywhere from appetizers to celebrations to cocktail creation, where it shines the most. If you haven't got a bottle of Silverport's Bubbliest in your fridge, are you REALLY a Cytherean? The advertisements for this line say no! # Omustation
   components:
   - type: Solution
     solution:
@@ -158,7 +160,7 @@
   - type: Label
     localizedLabel: reagent-name-champagne
   - type: Sprite
-    sprite: Objects/Consumable/Drinks/champagnebottle.rsi
+    sprite: _Omu/Objects/Consumable/Drinks/Bottles/champagne.rsi # Omustation
   - type: Openable
     closeable: false # Champagne corks are fat. Not worth the effort.
   - type: Sealable
@@ -600,17 +602,19 @@
 - type: entity
   parent: [DrinkVisualsAllFilled, DrinkBottleGlassSmallBase]
   id: DrinkBottleAle
-  name: Magm-Ale bottle
-  description: A true dorf's drink of choice.
+  name: Burszi-ale bottle # Omustation
+  description: Manufactured in Respite on New Gibson by Getmore, this is a true Burszian's drink of choice. That is, if you're not an IPC. You wouldn't be able to buy this ale then. Or think of buying it. Or afford it. # Omustation
   components:
   - type: Label
     localizedLabel: reagent-name-ale
   - type: Sprite
-    sprite: Objects/Consumable/Drinks/alebottle.rsi
-  - type: Openable
-    closeable: false # can't put the cap back on
-  - type: Sealable
-    examineTextUnsealed: "sealable-component-on-examine-is-unsealed-crown-cap" # tell the player why it can't close
+  # Omustation start - Real Bottle
+    sprite: _Omu/Objects/Consumable/Drinks/Bottles/ale.rsi
+  #- type: Openable
+  #  closeable: false # can't put the cap back on
+  #- type: Sealable
+  #  examineTextUnsealed: "sealable-component-on-examine-is-unsealed-crown-cap" # tell the player why it can't close
+  # Omustation end
 
 - type: entity
   parent: DrinkBottleAle

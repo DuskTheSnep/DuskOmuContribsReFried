@@ -42,3 +42,6 @@ flavor-complex-latte-caramel = like bitter caramel cream
 flavor-complex-latte-mocha = like bitter chocolate cream
 flavor-complex-latte-vanilla = like bitter vanilla cream
 flavor-complex-latte-pumpkin = like hot creamy coffee and autumn bliss
+
+flavor-complex-ale-omu = like hearty barley ale
+flavor-complex-champagne-omu = like bubbly bitter-sweetness

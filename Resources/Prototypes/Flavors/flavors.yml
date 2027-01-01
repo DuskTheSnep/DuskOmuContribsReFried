@@ -662,7 +662,7 @@
 - type: flavor
   id: ale
   flavorType: Complex
-  description: flavor-complex-ale
+  description: flavor-complex-ale-omu # Omustation
 
 - type: flavor
   id: cola
@@ -787,7 +787,7 @@
 - type: flavor
   id: champagne
   flavorType: Complex
-  description: flavor-complex-champagne
+  description: flavor-complex-champagne-omu # Omustation
 
 - type: flavor
   id: icedtea
