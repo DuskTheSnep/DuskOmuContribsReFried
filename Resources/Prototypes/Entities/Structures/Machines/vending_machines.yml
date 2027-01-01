@@ -254,7 +254,7 @@
   description: A technological marvel, supposedly able to mix just the mixture you'd like to drink the moment you ask for one.
   components:
   - type: VendingMachine
-    pack: BoozeOMatInventory
+    pack: BoozeOMatInventoryOmu # Omustation
   # Omustation start
   - type: VendingMachineEject
     soundVend: !type:SoundPathSpecifier
@@ -294,7 +294,7 @@
   description: A refurbished Booze-O-Mat for boosting operative morale. An imprint of a blood-red hardsuit is visible on one side, and the paint seems ashed off on the other side.
   components:
   - type: VendingMachine
-    pack: BoozeOMatInventory
+    pack: BoozeOMatInventoryOmu # Omustation
   - type: VendingMachineVisuals
     denyState: deny-unshaded
     loopDenyAnimation: false

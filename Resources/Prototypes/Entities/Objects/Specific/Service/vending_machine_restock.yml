@@ -43,7 +43,7 @@
   components:
   - type: VendingMachineRestock
     canRestock:
-    - BoozeOMatInventory
+    - BoozeOMatInventoryOmu # Omustation
   - type: Sprite
     layers:
     - state: base
