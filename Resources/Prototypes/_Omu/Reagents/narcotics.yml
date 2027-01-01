@@ -17,7 +17,7 @@
         conditions:
         - !type:ReagentCondition
           reagent: Caffeine
-          max: 15
+          max: 18
         walkSpeedModifier: 1.05
         sprintSpeedModifier: 1.05
       - !type:ModifyStatusEffect
@@ -28,25 +28,25 @@
         conditions:
         - !type:ReagentCondition
           reagent: Caffeine
-          min: 5
+          min: 6
       # Harmful
       - !type:MovementSpeedModifier
         conditions:
         - !type:ReagentCondition
           reagent: Caffeine
-          min: 15
+          min: 18
         walkSpeedModifier: 0.9
         sprintSpeedModifier: 0.9
       - !type:Jitter
         conditions:
         - !type:ReagentCondition
           reagent: Caffeine
-          min: 12
+          min: 15
       - !type:PopupMessage
         conditions:
         - !type:ReagentCondition
           reagent: Caffeine
-          min: 12
+          min: 15
         visualType: Small
         messages: [ "ephedrine-effect-heart-pounds" ]
         type: Local
@@ -55,7 +55,7 @@
         conditions:
         - !type:ReagentCondition
           reagent: Caffeine
-          min: 15
+          min: 18
         visualType: SmallCaution
         messages: [ "ephedrine-effect-tight-pain" ]
         type: Local
@@ -64,7 +64,7 @@
         conditions:
         - !type:ReagentCondition
           reagent: Caffeine
-          min: 15
+          min: 18
         - !type:MetabolizerTypeCondition
           type: [ Animal, Arachnid ]
           inverted: true
@@ -76,7 +76,7 @@
         conditions:
         - !type:ReagentCondition
           reagent: Caffeine
-          min: 15
+          min: 18
         - !type:MetabolizerTypeCondition
           type: [ Animal, Arachnid ]
           inverted: true
