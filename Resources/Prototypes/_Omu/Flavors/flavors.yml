@@ -185,3 +185,9 @@
   id: latte-pumpkin
   flavorType: Complex
   description: flavor-complex-latte-pumpkin
+
+
+- type: flavor
+  id: melon-liquor
+  flavorType: Complex
+  description: flavor-complex-melon-liquor

@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Taken from Aurorastation at https://github.com/Aurorastation/Aurora.3/raw/83804c67fa0e34a3a90564c3fafcc6f83bb5db32/icons/obj/item/reagent_containers/food/drinks/bottle.dmi. Open and Inhand sprites by DuskTheSnep",
+    "states": [
+        {
+            "name": "icon"
+        },
+        {
+            "name": "icon_open"
+        },
+        {
+            "name": "inhand-left",
+            "directions": 4
+        },
+        {
+            "name": "inhand-right",
+            "directions": 4
+        }
+    ]
+}

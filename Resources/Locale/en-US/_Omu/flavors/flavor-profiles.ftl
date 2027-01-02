@@ -45,3 +45,8 @@ flavor-complex-latte-pumpkin = like hot creamy coffee and autumn bliss
 
 flavor-complex-ale-omu = like hearty barley ale
 flavor-complex-champagne-omu = like bubbly bitter-sweetness
+flavor-complex-coffee-liquor-omu = like spiked latte
+flavor-complex-cognac-omu = like rich and smooth alcohol
+flavor-complex-gildlager-omu = burning cinnamon
+flavor-complex-gin-omu = like an alcoholic christmas tree
+flavor-complex-melon-liquor = like fruity alcohol

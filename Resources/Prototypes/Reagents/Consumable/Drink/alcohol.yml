@@ -43,7 +43,7 @@
   id: Ale
   name: reagent-name-ale
   parent: BaseAlcohol
-  desc: reagent-desc-ale
+  desc: reagent-desc-ale-omu # Omustation
   physicalDesc: reagent-physical-desc-bubbly
   flavor: ale
   color: "#F3BD37" # Omustation
@@ -196,7 +196,7 @@
   desc: reagent-desc-gin
   physicalDesc: reagent-physical-desc-strong-smelling
   flavor: gin
-  color: "#664300"
+  color: "#dfeef0" # Omustation
   recognizable: true
   metamorphicSprite:
     sprite: Objects/Consumable/Drinks/ginvodkaglass.rsi
@@ -237,7 +237,7 @@
   parent: BaseAlcohol
   desc: reagent-desc-melon-liquor
   physicalDesc: reagent-physical-desc-sweet
-  flavor: watermelon
+  flavor: melon-liquor # Omustation
   color: "#00FF33"
   metamorphicSprite:
     sprite: Objects/Consumable/Drinks/emeraldglass.rsi
@@ -1025,7 +1025,7 @@
   desc: reagent-desc-gildlager
   physicalDesc: reagent-physical-desc-strong-smelling
   flavor: gildlager
-  color: "#FFFF91"
+  color: "#FFFFD9" # Omustation
   metamorphicSprite:
     sprite: Objects/Consumable/Drinks/gildlagerglass.rsi
     state: icon_empty

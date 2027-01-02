@@ -169,13 +169,13 @@
 - type: entity
   parent: [DrinkVisualsAllFilled, DrinkBottleGlassBase]
   id: DrinkBottleCognac
-  name: cognac bottle
-  description: A sweet and strongly alcoholic drink, made after numerous distillations and years of maturing. You might as well not scream 'SHITCURITY' this time.
+  name: Cytherea Golden Sweetness cognac # Omustation
+  description: A sweet and strongly alcoholic drink, made after numerous distillations and years of maturing. Savor this, and feel the real high life. # Omustation
   components:
   - type: Label
     localizedLabel: reagent-name-cognac
   - type: Sprite
-    sprite: Objects/Consumable/Drinks/cognacbottle.rsi
+    sprite: _Omu/Objects/Consumable/Drinks/Bottles/cognac.rsi
 
 - type: entity
   parent: DrinkBottleCognac
@@ -212,15 +212,15 @@
     maxFillLevels: 6
 
 - type: entity
-  parent: [DrinkVisualsAllFilled, DrinkBottleGlassBase]
+  parent: [DrinkVisualsOpenable, DrinkBottleGlassBase] # Omustation - VisualsAllFilled to VisualsOpenable
   id: DrinkBottleGin
-  name: Griffeater gin
-  description: A bottle of high quality gin, produced in the New London Space Station.
+  name: Borovicka gin # Omustation
+  description: A bottle of good quality gin. Previously a mainstay in bars throughout (and beyond) the spur, it has become scarcer since the Solarian collapse, only remaining in stock thanks to Idris ownership of the Visegradi facilities that produce it. # Omustation
   components:
   - type: Label
     localizedLabel: reagent-name-gin
   - type: Sprite
-    sprite: Objects/Consumable/Drinks/ginbottle.rsi
+    sprite: _Omu/Objects/Consumable/Drinks/Bottles/gin.rsi # Omustation
 
 - type: entity
   parent: DrinkBottleGin
@@ -236,13 +236,13 @@
 - type: entity
   parent: [DrinkVisualsAllFilled, DrinkBottleGlassBase]
   id: DrinkBottleGildlager
-  name: Gildlager bottle
-  description: 100 proof cinnamon schnapps, made for alcoholic teen girls on spring break.
+  name: Uptown Cytherean gildlager # Omustation
+  description: Not as sophisticated as Cytherea Artiste, but I guess if you *really* want to have pure gold in your drink... # Omustation
   components:
   - type: Label
     localizedLabel: reagent-name-gildlager
   - type: Sprite
-    sprite: Objects/Consumable/Drinks/gildlagerbottle.rsi
+    sprite: _Omu/Objects/Consumable/Drinks/Bottles/gildlager.rsi
 
 - type: entity
   parent: DrinkBottleGildlager
@@ -258,13 +258,13 @@
 - type: entity
   parent: [ DrinkVisualsOpenable, DrinkBottleGlassBase ]
   id: DrinkBottleCoffeeLiqueur
-  name: coffee liqueur bottle
-  description: The great taste of coffee with none of the benifits.
+  name: Nixiqi's Happy Accident coffee liqueur # Omustation
+  description: A particularly genius Skrell came up with the recipe by accident in a hydroponics lab by spilling coffee in their herbal concoction, or so the story goes. # Omustation
   components:
   - type: Label
     localizedLabel: reagent-name-coffeeliqueur
   - type: Sprite
-    sprite: Objects/Consumable/Drinks/coffeeliqueurbottle.rsi
+    sprite: _Omu/Objects/Consumable/Drinks/Bottles/coffeeliqueur.rsi # Omustation
 
 - type: entity
   parent: DrinkBottleCoffeeLiqueur
@@ -281,7 +281,7 @@
   parent: [DrinkVisualsAllFilled, DrinkBottleGlassBaseFull]
   id: DrinkMelonLiquorBottleFull
   name: Emeraldine melon liquor
-  description: A bottle of 46 proof Emeraldine melon liquor. Sweet and light.
+  description: A bottle of 46 proof Emeraldine Melon Liquor, made from a Silversun-grown variety of melon. Sweet and light, and surprisingly cheap considering the manufacturer. # Omustation
   components:
   - type: Solution
     solution:
@@ -291,14 +291,16 @@
   - type: Label
     localizedLabel: reagent-name-melon-liquor
   - type: Sprite
-    sprite: Objects/Consumable/Drinks/alco-bottle.rsi
-    layers:
-      - state: icon_empty
-        map: ["enum.OpenableVisuals.Layer"]
-      - state: fill-6
-        map: ["enum.SolutionContainerLayers.Fill"]
-  - type: SolutionContainerVisuals
-    maxFillLevels: 6
+    # Omustation start
+    sprite: _Omu/Objects/Consumable/Drinks/Bottles/melonliquor.rsi
+  #  layers:
+  #    - state: icon_empty
+  #      map: ["enum.OpenableVisuals.Layer"]
+  #    - state: fill-6
+  #      map: ["enum.SolutionContainerLayers.Fill"]
+  #- type: SolutionContainerVisuals
+  #  maxFillLevels: 6
+  # Omustation end
 
 - type: entity
   parent: [DrinkVisualsAllFilled, DrinkBottleGlassBase]

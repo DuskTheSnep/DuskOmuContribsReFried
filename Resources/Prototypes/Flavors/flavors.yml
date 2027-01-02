@@ -587,7 +587,7 @@
 - type: flavor
   id: cognac
   flavorType: Complex
-  description: flavor-complex-cognac
+  description: flavor-complex-cognac-omu # Omustation
 
 - type: flavor
   id: mead
@@ -772,7 +772,7 @@
 - type: flavor
   id: coffeeliquor
   flavorType: Complex
-  description: flavor-complex-coffee-liquor
+  description: flavor-complex-coffee-liquor-omu # Omustation
 
 - type: flavor
   id: whiskey
@@ -987,7 +987,7 @@
 - type: flavor
   id: gin
   flavorType: Complex
-  description: flavor-complex-gin
+  description: flavor-complex-gin-omu # Omustation
 
 - type: flavor
   id: acidspit
@@ -1072,7 +1072,7 @@
 - type: flavor
   id: gildlager
   flavorType: Complex
-  description: flavor-complex-gildlager
+  description: flavor-complex-gildlager-omu # Omustation
 
 - type: flavor
   id: grog
